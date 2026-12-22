@@ -1,0 +1,130 @@
+[
+ {
+  "id": "rr",
+  "label": "Insurance: rights & responsibilities"
+ },
+ {
+  "id": "ins",
+  "label": "Insurance & billing"
+ },
+ {
+  "id": "dental",
+  "label": "Dental"
+ },
+ {
+  "id": "cardio",
+  "label": "Cardiology"
+ },
+ {
+  "id": "pcp",
+  "label": "Primary care"
+ },
+ {
+  "id": "ob",
+  "label": "OB/GYN"
+ },
+ {
+  "id": "peds",
+  "label": "Pediatrics"
+ },
+ {
+  "id": "psych",
+  "label": "Mental health"
+ },
+ {
+  "id": "legal",
+  "label": "Legal"
+ },
+ {
+  "id": "im",
+  "label": "Internal medicine"
+ },
+ {
+  "id": "uro",
+  "label": "Urology & kidney"
+ },
+ {
+  "id": "eye",
+  "label": "Eye (ophthalmology)"
+ },
+ {
+  "id": "ent",
+  "label": "ENT (ear, nose, throat)"
+ },
+ {
+  "id": "pt",
+  "label": "Physical therapy"
+ },
+ {
+  "id": "ortho",
+  "label": "Orthopedics"
+ },
+ {
+  "id": "neuro",
+  "label": "Neurology"
+ },
+ {
+  "id": "gi",
+  "label": "GI (stomach & digestion)"
+ },
+ {
+  "id": "pulm",
+  "label": "Lungs & breathing"
+ },
+ {
+  "id": "endo",
+  "label": "Endocrinology & diabetes"
+ },
+ {
+  "id": "derm",
+  "label": "Dermatology (skin)"
+ },
+ {
+  "id": "onc",
+  "label": "Oncology (cancer)"
+ },
+ {
+  "id": "surg",
+  "label": "Surgery & pre-op"
+ },
+ {
+  "id": "anes",
+  "label": "Anesthesia"
+ },
+ {
+  "id": "er",
+  "label": "ER & 911"
+ },
+ {
+  "id": "pharm",
+  "label": "Pharmacy & medications"
+ },
+ {
+  "id": "wic",
+  "label": "WIC"
+ },
+ {
+  "id": "snap",
+  "label": "SNAP & public benefits"
+ },
+ {
+  "id": "bank",
+  "label": "Banking & bills"
+ },
+ {
+  "id": "claims",
+  "label": "Claims (workers' comp, auto)"
+ },
+ {
+  "id": "social",
+  "label": "Social services & admin"
+ },
+ {
+  "id": "med",
+  "label": "Medical (general)"
+ },
+ {
+  "id": "general",
+  "label": "Everyday phrases & idioms"
+ }
+]

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Glossary data is stored byte-for-byte; never normalize it.
+data/** -text
