@@ -22,6 +22,7 @@ An offline English <> Arabic glossary for phone interpreters, used live during c
   - `domains.json` – domains with their group, in display order
   - `terms/<domainId>.json` – terms, filed under their first domain
   - `scripts/<domainId>.json` – scripted lines grouped into chunks
+  - `dialect-names.json` – English and Arabic display names for the 10 dialect codes
   - `clusters.json` – groups of related term ids
   - `dialects/*.json` – dialect entries (must be verified and sourced; see `dialects/README.md`)
 - `/src/components` – React components

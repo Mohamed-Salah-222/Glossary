@@ -1,12 +1,15 @@
 import { z } from 'zod';
 import {
   ClusterSchema,
+  DIALECTS,
   DialectEntrySchema,
+  DialectNameSchema,
   DomainSchema,
   ScriptChunkSchema,
   TermSchema,
   type Cluster,
   type DialectEntry,
+  type DialectName,
   type Domain,
   type ScriptChunk,
   type Term,
@@ -23,6 +26,8 @@ export interface RawData {
   clusters: unknown;
   /** data/dialects/<name>.json */
   dialectFiles: Record<string, unknown>;
+  /** data/dialect-names.json */
+  dialectNames: unknown;
 }
 
 export interface GlossaryData {
@@ -32,6 +37,8 @@ export interface GlossaryData {
   scriptFiles: Record<string, ScriptChunk[]>;
   clusters: Cluster[];
   dialectFiles: Record<string, DialectEntry[]>;
+  /** one per dialect code, in file order */
+  dialectNames: DialectName[];
 }
 
 export type ValidationResult =
@@ -75,6 +82,8 @@ export function validateData(raw: RawData): ValidationResult {
     parse(DialectEntrySchema, v, `dialects/${k}.json`),
   );
 
+  const dialectNames = parse(DialectNameSchema, raw.dialectNames, 'dialect-names.json');
+
   // Unique ids within each kind; terms and script lines share one id space.
   const checkUnique = (label: string, entries: [id: string, where: string][]) => {
     const seen = new Map<string, string>();
@@ -115,6 +124,14 @@ export function validateData(raw: RawData): ValidationResult {
       es.map((e): [string, string] => [e.id, `dialects/${f}.json`]),
     ),
   );
+
+  const namedCodes = checkUnique(
+    'dialect name',
+    dialectNames.map((d) => [d.code, 'dialect-names.json']),
+  );
+  for (const code of DIALECTS) {
+    if (!namedCodes.has(code)) errors.push(`dialect-names.json: missing dialect "${code}"`);
+  }
 
   const checkDomain = (domainId: string, where: string) => {
     if (!domainIds.has(domainId)) errors.push(`${where}: unknown domain "${domainId}"`);
@@ -159,7 +176,7 @@ export function validateData(raw: RawData): ValidationResult {
   if (errors.length) return { ok: false, data: undefined, errors };
   return {
     ok: true,
-    data: { domains, termFiles, scriptFiles, clusters, dialectFiles },
+    data: { domains, termFiles, scriptFiles, clusters, dialectFiles, dialectNames },
     errors: [],
   };
 }

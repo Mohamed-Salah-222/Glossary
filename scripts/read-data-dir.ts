@@ -30,5 +30,6 @@ export function readDataDir(dir: string): RawData {
     scriptFiles: readFolder('scripts'),
     clusters: existsSync(clustersPath) ? readJson(clustersPath) : [],
     dialectFiles: readFolder('dialects'),
+    dialectNames: readJson(join(dir, 'dialect-names.json')),
   };
 }

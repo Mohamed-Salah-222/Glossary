@@ -46,6 +46,8 @@ describe('validateData', () => {
       /scripts\/rr\.json at 1\.lines\.0\.ar_eg: must not be empty/,
       /dialects\/xx\.json at 0\.dialect/,
       /dialects\/xx\.json at 0\.source/,
+      /dialect-names\.json at 0\.ar: must not be empty/,
+      /dialect-names\.json: missing dialect "ma"/,
       /Duplicate term\/script line id "s1" in scripts\/rr\.json \(first in terms\/med\.json\)/,
       /terms\/med\.json term t1: unknown domain "nope"/,
       /terms\/med\.json term t1: related id "t404" does not exist/,

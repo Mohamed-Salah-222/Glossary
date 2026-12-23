@@ -1,10 +1,12 @@
 import { z } from 'zod';
+import { DIALECTS, DOMAIN_GROUPS, TERM_SOURCES } from './constants.ts';
+
+export { DIALECTS, DOMAIN_GROUPS, TERM_SOURCES };
 
 /** A string with at least one non-whitespace character. Never trims or alters the text. */
 const text = z.string().regex(/\S/, 'must not be empty');
 const id = z.string().regex(/^[A-Za-z0-9][A-Za-z0-9_-]*$/, 'invalid id');
 
-export const DOMAIN_GROUPS = ['Insurance & benefits', 'Medical', 'Other'] as const;
 export const DomainGroupSchema = z.enum(DOMAIN_GROUPS);
 
 export const DomainSchema = z.strictObject({
@@ -12,8 +14,6 @@ export const DomainSchema = z.strictObject({
   label: text,
   group: DomainGroupSchema,
 });
-
-export const TERM_SOURCES = ['bank', 'curated', 'user'] as const;
 
 export const TermSchema = z.strictObject({
   id,
@@ -51,8 +51,6 @@ export const ClusterSchema = z.strictObject({
   groups: z.record(text, z.array(id)).optional(),
 });
 
-export const DIALECTS = ['eg', 'sd', 'lv', 'iq', 'gulf', 'ye', 'ly', 'tn', 'dz', 'ma'] as const;
-
 export const DialectEntrySchema = z.strictObject({
   id,
   dialect: z.enum(DIALECTS),
@@ -68,6 +66,13 @@ export const DialectEntrySchema = z.strictObject({
   verified: z.boolean(),
 });
 
+/** Display names for the dialect codes (data/dialect-names.json). */
+export const DialectNameSchema = z.strictObject({
+  code: z.enum(DIALECTS),
+  en: text,
+  ar: text,
+});
+
 export type DomainGroup = z.infer<typeof DomainGroupSchema>;
 export type Domain = z.infer<typeof DomainSchema>;
 export type Term = z.infer<typeof TermSchema>;
@@ -76,3 +81,4 @@ export type ScriptChunk = z.infer<typeof ScriptChunkSchema>;
 export type Cluster = z.infer<typeof ClusterSchema>;
 export type Dialect = (typeof DIALECTS)[number];
 export type DialectEntry = z.infer<typeof DialectEntrySchema>;
+export type DialectName = z.infer<typeof DialectNameSchema>;

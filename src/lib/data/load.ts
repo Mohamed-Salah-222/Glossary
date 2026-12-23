@@ -7,16 +7,18 @@
  */
 import rawDomains from '../../../data/domains.json';
 import rawClusters from '../../../data/clusters.json';
-import { DOMAIN_GROUPS } from '../schema.ts';
+import rawDialectNames from '../../../data/dialect-names.json';
+import { DOMAIN_GROUPS } from '../constants.ts';
 import type {
   Cluster,
   DialectEntry,
+  DialectName,
   Domain,
   DomainGroup,
   ScriptChunk,
   Term,
 } from '../schema.ts';
-import { validateData, type GlossaryData, type RawData } from '../validate.ts';
+import type { GlossaryData, RawData } from '../validate.ts';
 
 const glob = (modules: Record<string, unknown>): Record<string, unknown> =>
   Object.fromEntries(
@@ -36,18 +38,18 @@ const raw: RawData = {
   dialectFiles: glob(
     import.meta.glob('../../../data/dialects/*.json', { eager: true, import: 'default' }),
   ),
+  dialectNames: rawDialectNames,
 };
 
-function load(): GlossaryData {
-  if (import.meta.env.DEV) {
-    const result = validateData(raw);
-    if (!result.ok) throw new Error(`Invalid glossary data:\n${result.errors.join('\n')}`);
-    return result.data;
-  }
-  return raw as unknown as GlossaryData;
+// Dev and tests only. The dynamic import keeps Zod and the validator out of the
+// production bundle; the build already validated the data (scripts/validate-data.ts).
+if (import.meta.env.DEV) {
+  const { validateData } = await import('../validate.ts');
+  const result = validateData(raw);
+  if (!result.ok) throw new Error(`Invalid glossary data:\n${result.errors.join('\n')}`);
 }
 
-const data = load();
+const data = raw as unknown as GlossaryData;
 
 const domains: readonly Domain[] = data.domains;
 const domainOrder = new Map(domains.map((d, i) => [d.id, i]));
@@ -102,5 +104,8 @@ export const getScripts = (domainId: string): readonly ScriptChunk[] =>
 export const getAllTerms = (): readonly Term[] => allTerms;
 
 export const getClusters = (): readonly Cluster[] => clusters;
+
+/** The 10 dialect codes with English and Arabic display names. */
+export const getDialectNames = (): readonly DialectName[] => data.dialectNames;
 
 export const getDialectEntries = (): readonly DialectEntry[] => dialectEntries;

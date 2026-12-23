@@ -1,0 +1,12 @@
+[
+  { "code": "eg", "en": "Egyptian", "ar": "مصري" },
+  { "code": "sd", "en": "Sudanese", "ar": "سوداني" },
+  { "code": "lv", "en": "Levantine", "ar": "شامي" },
+  { "code": "iq", "en": "Iraqi", "ar": "عراقي" },
+  { "code": "gulf", "en": "Gulf", "ar": "خليجي" },
+  { "code": "ye", "en": "Yemeni", "ar": "يمني" },
+  { "code": "ly", "en": "Libyan", "ar": "ليبي" },
+  { "code": "tn", "en": "Tunisian", "ar": "تونسي" },
+  { "code": "dz", "en": "Algerian", "ar": "جزائري" },
+  { "code": "ma", "en": "Moroccan", "ar": "مغربي" }
+]
