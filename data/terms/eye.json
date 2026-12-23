@@ -1,0 +1,313 @@
+[
+ {
+  "id": "t0314",
+  "en": "eye exam",
+  "ar_eg": "كشف نظر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0315",
+  "en": "blurry vision",
+  "ar_eg": "زغللة / الرؤية مش واضحة",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0316",
+  "en": "double vision",
+  "ar_eg": "بشوف الحاجة اتنين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0317",
+  "en": "floaters",
+  "ar_eg": "نقط أو خيوط سودا قدام العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0318",
+  "en": "flashes of light",
+  "ar_eg": "ومضات نور",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0319",
+  "en": "eye drops",
+  "ar_eg": "قطرة",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0320",
+  "en": "dilate your pupils",
+  "ar_eg": "نوسع حدقة العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0321",
+  "en": "pupil",
+  "ar_eg": "حدقة العين / النني",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0322",
+  "en": "retina",
+  "ar_eg": "الشبكية",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0323",
+  "en": "cornea",
+  "ar_eg": "القرنية",
+  "domains": [
+   "eye",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0324",
+  "en": "lens",
+  "ar_eg": "العدسة",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0325",
+  "en": "eyelid",
+  "ar_eg": "جفن العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0326",
+  "en": "glaucoma",
+  "ar_eg": "المية الزرقا",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0327",
+  "en": "cataract",
+  "ar_eg": "المية البيضا",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0328",
+  "en": "macular degeneration",
+  "ar_eg": "ضمور الشبكية (البقعة الصفرا)",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0329",
+  "en": "diabetic retinopathy",
+  "ar_eg": "اعتلال الشبكية بسبب السكر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0330",
+  "en": "eye pressure",
+  "ar_eg": "ضغط العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0331",
+  "en": "dry eyes",
+  "ar_eg": "جفاف في العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0332",
+  "en": "pink eye (conjunctivitis)",
+  "ar_eg": "التهاب الملتحمة / رمد",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0333",
+  "en": "itchy, watery eyes",
+  "ar_eg": "العين بتاكلني وبتدمع",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0334",
+  "en": "nearsighted",
+  "ar_eg": "قصر نظر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0335",
+  "en": "farsighted",
+  "ar_eg": "طول نظر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0336",
+  "en": "astigmatism",
+  "ar_eg": "استجماتيزم",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0337",
+  "en": "prescription glasses",
+  "ar_eg": "نضارة نظر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0338",
+  "en": "contact lenses",
+  "ar_eg": "عدسات لاصقة",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0339",
+  "en": "reading glasses",
+  "ar_eg": "نضارة قراية",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0340",
+  "en": "cover your left eye",
+  "ar_eg": "غطي عينك الشمال",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0341",
+  "en": "read the smallest line you can",
+  "ar_eg": "اقرا أصغر سطر تقدر تشوفه",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0342",
+  "en": "lazy eye",
+  "ar_eg": "كسل في العين",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0343",
+  "en": "stye",
+  "ar_eg": "شحاذ",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0344",
+  "en": "laser surgery",
+  "ar_eg": "عملية ليزر",
+  "domains": [
+   "eye"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

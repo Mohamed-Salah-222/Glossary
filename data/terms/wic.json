@@ -1,0 +1,182 @@
+[
+ {
+  "id": "t0665",
+  "en": "WIC (Women, Infants and Children)",
+  "ar_eg": "برنامج WIC لدعم أكل الحوامل والأمهات والأطفال",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0666",
+  "en": "WIC appointment / certification",
+  "ar_eg": "ميعاد WIC / التسجيل في البرنامج",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0667",
+  "en": "eligible up to age 5",
+  "ar_eg": "الطفل مستحق لحد ٥ سنين",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0668",
+  "en": "proof of income",
+  "ar_eg": "إثبات دخل",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0669",
+  "en": "proof of identity",
+  "ar_eg": "إثبات شخصية",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0670",
+  "en": "proof of address",
+  "ar_eg": "إثبات سكن",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0671",
+  "en": "WIC card (EBT)",
+  "ar_eg": "كارت WIC",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0672",
+  "en": "benefits are loaded on your card",
+  "ar_eg": "المزايا اتحملت على الكارت",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0673",
+  "en": "approved foods list",
+  "ar_eg": "قائمة الأكل المسموح",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0674",
+  "en": "infant formula",
+  "ar_eg": "لبن صناعي للأطفال",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0675",
+  "en": "breastfeeding support / peer counselor",
+  "ar_eg": "دعم الرضاعة الطبيعية / مستشارة رضاعة",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0676",
+  "en": "breast pump",
+  "ar_eg": "شفاط لبن",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0677",
+  "en": "height and weight check",
+  "ar_eg": "قياس الطول والوزن",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0678",
+  "en": "hemoglobin finger stick",
+  "ar_eg": "تحليل هيموجلوبين من صباع الإيد",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0679",
+  "en": "nutrition education",
+  "ar_eg": "توعية عن التغذية",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0680",
+  "en": "benefits expire at the end of the month",
+  "ar_eg": "المزايا بتنتهي آخر الشهر",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0681",
+  "en": "unused benefits do not roll over",
+  "ar_eg": "اللي متصرفش مش بيترحل للشهر الجاي",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0682",
+  "en": "missed appointment",
+  "ar_eg": "ميعاد فاتك",
+  "domains": [
+   "wic"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

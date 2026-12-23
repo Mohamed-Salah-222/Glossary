@@ -1,0 +1,223 @@
+[
+ {
+  "id": "t0643",
+  "en": "pharmacy",
+  "ar_eg": "صيدلية",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0644",
+  "en": "pick up your prescription",
+  "ar_eg": "تستلم الدوا",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0645",
+  "en": "refills left",
+  "ar_eg": "التجديدات الباقية",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0646",
+  "en": "prior authorization needed",
+  "ar_eg": "محتاج موافقة مسبقة من التأمين",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0647",
+  "en": "generic version",
+  "ar_eg": "البديل (جنيريك)",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0648",
+  "en": "take with food",
+  "ar_eg": "خده مع الأكل",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0649",
+  "en": "take at bedtime",
+  "ar_eg": "خده قبل النوم",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0650",
+  "en": "as needed",
+  "ar_eg": "عند اللزوم",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0651",
+  "en": "every 6 hours",
+  "ar_eg": "كل ٦ ساعات",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0652",
+  "en": "finish the whole course",
+  "ar_eg": "كمل الكورس كله",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0653",
+  "en": "do not crush or chew",
+  "ar_eg": "متكسرهاش ولا تمضغها",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0654",
+  "en": "tablet / capsule",
+  "ar_eg": "قرص / كبسولة",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0655",
+  "en": "liquid / suspension",
+  "ar_eg": "شراب",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0656",
+  "en": "drops",
+  "ar_eg": "نقط",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0657",
+  "en": "patch",
+  "ar_eg": "لزقة",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0658",
+  "en": "suppository",
+  "ar_eg": "لبوس",
+  "domains": [
+   "pharm",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0659",
+  "en": "injection",
+  "ar_eg": "حقنة",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0660",
+  "en": "drowsiness",
+  "ar_eg": "نعاس / نوم",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0661",
+  "en": "do not drink alcohol with this",
+  "ar_eg": "متشربش كحول مع الدوا ده",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0662",
+  "en": "drug interaction",
+  "ar_eg": "تعارض بين الأدوية",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0663",
+  "en": "mail-order pharmacy",
+  "ar_eg": "صيدلية بتبعت الدوا بالبريد",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0664",
+  "en": "90-day supply",
+  "ar_eg": "كمية تكفي ٩٠ يوم",
+  "domains": [
+   "pharm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "id": "t0471",
+  "en": "heartburn",
+  "ar_eg": "حموضة",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0472",
+  "en": "acid reflux (GERD)",
+  "ar_eg": "ارتجاع المريء",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0473",
+  "en": "bloating",
+  "ar_eg": "انتفاخ",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0474",
+  "en": "gas",
+  "ar_eg": "غازات",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0475",
+  "en": "abdominal pain",
+  "ar_eg": "ألم في البطن",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0476",
+  "en": "cramping",
+  "ar_eg": "مغص",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0477",
+  "en": "stomach ulcer",
+  "ar_eg": "قرحة في المعدة",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0478",
+  "en": "H. pylori",
+  "ar_eg": "جرثومة المعدة",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0479",
+  "en": "gallstones",
+  "ar_eg": "حصوة في المرارة",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0480",
+  "en": "gallbladder",
+  "ar_eg": "المرارة",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0481",
+  "en": "pancreatitis",
+  "ar_eg": "التهاب البنكرياس",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0482",
+  "en": "hepatitis",
+  "ar_eg": "التهاب كبدي (فيروس سي / بي)",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0483",
+  "en": "cirrhosis",
+  "ar_eg": "تليف الكبد",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0484",
+  "en": "irritable bowel syndrome (IBS)",
+  "ar_eg": "القولون العصبي",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0485",
+  "en": "Crohn's disease",
+  "ar_eg": "مرض كرون",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0486",
+  "en": "hemorrhoids",
+  "ar_eg": "بواسير",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0487",
+  "en": "anal fissure",
+  "ar_eg": "شرخ شرجي",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0488",
+  "en": "black, tarry stool",
+  "ar_eg": "براز أسود زي القطران",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0489",
+  "en": "blood in the stool",
+  "ar_eg": "دم في البراز",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0490",
+  "en": "stool sample",
+  "ar_eg": "عينة براز",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0491",
+  "en": "upper endoscopy",
+  "ar_eg": "منظار على المعدة",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0492",
+  "en": "colonoscopy prep",
+  "ar_eg": "تحضير منظار القولون (الملين)",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0493",
+  "en": "clear liquid diet",
+  "ar_eg": "سوايل شفافة بس",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0494",
+  "en": "polyp",
+  "ar_eg": "لحمية / زائدة لحمية",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0495",
+  "en": "appendicitis",
+  "ar_eg": "التهاب الزايدة",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0496",
+  "en": "hernia",
+  "ar_eg": "فتق",
+  "domains": [
+   "gi",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0497",
+  "en": "loss of appetite",
+  "ar_eg": "فقدان شهية",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0498",
+  "en": "difficulty swallowing",
+  "ar_eg": "صعوبة في البلع",
+  "domains": [
+   "gi"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

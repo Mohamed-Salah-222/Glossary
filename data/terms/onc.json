@@ -1,0 +1,214 @@
+[
+ {
+  "id": "t0560",
+  "en": "tumor",
+  "ar_eg": "ورم",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0561",
+  "en": "benign / malignant",
+  "ar_eg": "حميد / خبيث",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0562",
+  "en": "cancer has spread (metastasized)",
+  "ar_eg": "السرطان انتشر",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0563",
+  "en": "stage",
+  "ar_eg": "مرحلة",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0564",
+  "en": "chemotherapy",
+  "ar_eg": "كيماوي",
+  "domains": [
+   "onc",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0565",
+  "en": "radiation therapy",
+  "ar_eg": "علاج إشعاعي",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0566",
+  "en": "immunotherapy",
+  "ar_eg": "علاج مناعي",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0567",
+  "en": "infusion",
+  "ar_eg": "محلول / جلسة بالوريد",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0568",
+  "en": "port",
+  "ar_eg": "بورت (قسطرة تحت الجلد)",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0569",
+  "en": "PET scan",
+  "ar_eg": "أشعة مقطعية بالصبغة (بت سكان)",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0570",
+  "en": "oncologist",
+  "ar_eg": "دكتور أورام",
+  "domains": [
+   "onc",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0571",
+  "en": "remission",
+  "ar_eg": "الحالة مستقرة / المرض اختفى",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0572",
+  "en": "recurrence",
+  "ar_eg": "المرض رجع",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0573",
+  "en": "lymph nodes",
+  "ar_eg": "الغدد الليمفاوية",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0574",
+  "en": "mastectomy",
+  "ar_eg": "استئصال الثدي",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0575",
+  "en": "lumpectomy",
+  "ar_eg": "استئصال الورم من الثدي",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0576",
+  "en": "hair loss from chemo",
+  "ar_eg": "الشعر هيقع من الكيماوي",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0577",
+  "en": "low white blood count",
+  "ar_eg": "المناعة واطية / كرات بيضا قليلة",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0578",
+  "en": "palliative care",
+  "ar_eg": "رعاية تلطيفية (تخفيف الأعراض)",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0579",
+  "en": "hospice",
+  "ar_eg": "رعاية آخر مرحلة / دار رعاية المرضى في المرحلة الأخيرة",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0580",
+  "en": "clinical trial",
+  "ar_eg": "دراسة علاجية / تجربة علاج جديد",
+  "domains": [
+   "onc"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

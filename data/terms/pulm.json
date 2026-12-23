@@ -1,0 +1,203 @@
+[
+ {
+  "id": "t0499",
+  "en": "asthma",
+  "ar_eg": "ربو / أزمة صدر",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0500",
+  "en": "inhaler",
+  "ar_eg": "بخاخة",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0501",
+  "en": "rescue inhaler",
+  "ar_eg": "بخاخة الطوارئ",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0502",
+  "en": "nebulizer",
+  "ar_eg": "جهاز جلسات (نيبولايزر)",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0503",
+  "en": "wheezing",
+  "ar_eg": "صفير في الصدر / تزييق",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0504",
+  "en": "shortness of breath",
+  "ar_eg": "ضيق نفس / نهجان",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0505",
+  "en": "coughing up phlegm",
+  "ar_eg": "كحة ببلغم",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0506",
+  "en": "coughing up blood",
+  "ar_eg": "كحة بدم",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0507",
+  "en": "pneumonia",
+  "ar_eg": "التهاب رئوي",
+  "domains": [
+   "pulm",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0508",
+  "en": "bronchitis",
+  "ar_eg": "التهاب شعبي",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0509",
+  "en": "tuberculosis (TB)",
+  "ar_eg": "السل / الدرن",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0510",
+  "en": "TB skin test",
+  "ar_eg": "اختبار السل في الجلد",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0511",
+  "en": "chest x-ray",
+  "ar_eg": "أشعة على الصدر",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0512",
+  "en": "pulmonary function test",
+  "ar_eg": "اختبار وظائف التنفس",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0513",
+  "en": "oxygen saturation",
+  "ar_eg": "نسبة الأكسجين",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0514",
+  "en": "home oxygen",
+  "ar_eg": "أكسجين في البيت",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0515",
+  "en": "blood clot in the lung",
+  "ar_eg": "جلطة في الرئة",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0516",
+  "en": "take a deep breath in and out",
+  "ar_eg": "خد نفس عميق وطلعه",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0517",
+  "en": "smoking cessation",
+  "ar_eg": "الإقلاع عن التدخين",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0518",
+  "en": "pack-years / how many packs a day",
+  "ar_eg": "كام علبة سجاير في اليوم",
+  "domains": [
+   "pulm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

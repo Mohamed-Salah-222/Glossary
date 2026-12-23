@@ -1,0 +1,213 @@
+[
+ {
+  "id": "t0723",
+  "en": "claim",
+  "ar_eg": "مطالبة",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0724",
+  "en": "claim number",
+  "ar_eg": "رقم المطالبة",
+  "domains": [
+   "claims",
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0725",
+  "en": "claimant",
+  "ar_eg": "صاحب المطالبة",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0726",
+  "en": "adjuster",
+  "ar_eg": "مقيّم التعويضات",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0727",
+  "en": "workers' compensation",
+  "ar_eg": "تعويض إصابة العمل",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0728",
+  "en": "date of injury",
+  "ar_eg": "تاريخ الإصابة",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0729",
+  "en": "how did the injury happen?",
+  "ar_eg": "الإصابة حصلت إزاي؟",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0730",
+  "en": "recorded statement",
+  "ar_eg": "أقوال متسجلة",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0731",
+  "en": "light duty / modified duty",
+  "ar_eg": "شغل خفيف",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0732",
+  "en": "return to work",
+  "ar_eg": "الرجوع للشغل",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0733",
+  "en": "temporary total disability",
+  "ar_eg": "عجز كلي مؤقت",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0734",
+  "en": "permanent impairment rating",
+  "ar_eg": "نسبة العجز الدائم",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0735",
+  "en": "independent medical exam (IME)",
+  "ar_eg": "كشف طبي من دكتور محايد",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0736",
+  "en": "lost wages",
+  "ar_eg": "أجر ضايع",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0737",
+  "en": "settlement",
+  "ar_eg": "تسوية",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0738",
+  "en": "at fault / not at fault",
+  "ar_eg": "غلطان / مش غلطان",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0739",
+  "en": "police report",
+  "ar_eg": "محضر",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0740",
+  "en": "liability",
+  "ar_eg": "المسؤولية",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0741",
+  "en": "claim was denied",
+  "ar_eg": "المطالبة اترفضت",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0742",
+  "en": "file an appeal",
+  "ar_eg": "تقدم تظلم",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0743",
+  "en": "deadline to appeal",
+  "ar_eg": "آخر ميعاد للتظلم",
+  "domains": [
+   "claims"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

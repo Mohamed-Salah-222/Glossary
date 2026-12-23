@@ -1,0 +1,206 @@
+[
+ {
+  "id": "t0184",
+  "en": "prenatal care",
+  "ar_eg": "متابعة الحمل",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0185",
+  "en": "due date",
+  "ar_eg": "ميعاد الولادة المتوقع",
+  "domains": [
+   "ob",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0186",
+  "en": "ultrasound",
+  "ar_eg": "سونار",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0187",
+  "en": "contractions",
+  "ar_eg": "طلق / انقباضات",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0188",
+  "en": "my water broke",
+  "ar_eg": "المية نزلت",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0189",
+  "en": "miscarriage",
+  "ar_eg": "إجهاض / سقط",
+  "domains": [
+   "ob",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0190",
+  "en": "C-section",
+  "ar_eg": "ولادة قيصري",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0191",
+  "en": "vaginal delivery",
+  "ar_eg": "ولادة طبيعية",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0192",
+  "en": "epidural",
+  "ar_eg": "إبرة الظهر (إبيدورال)",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0193",
+  "en": "period",
+  "ar_eg": "الدورة الشهرية",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0194",
+  "en": "last menstrual period (LMP)",
+  "ar_eg": "أول يوم في آخر دورة",
+  "domains": [
+   "ob",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0195",
+  "en": "birth control",
+  "ar_eg": "وسيلة منع الحمل",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0196",
+  "en": "IUD",
+  "ar_eg": "لولب",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0197",
+  "en": "gestational diabetes",
+  "ar_eg": "سكر الحمل",
+  "domains": [
+   "ob",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0198",
+  "en": "preeclampsia",
+  "ar_eg": "تسمم الحمل",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0199",
+  "en": "breastfeeding",
+  "ar_eg": "رضاعة طبيعية",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0200",
+  "en": "postpartum",
+  "ar_eg": "بعد الولادة",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0201",
+  "en": "spotting",
+  "ar_eg": "نقط دم",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0202",
+  "en": "vaginal discharge",
+  "ar_eg": "إفرازات",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0203",
+  "en": "pelvic exam",
+  "ar_eg": "كشف داخلي",
+  "domains": [
+   "ob"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

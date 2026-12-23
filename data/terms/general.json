@@ -1,0 +1,570 @@
+[
+ {
+  "id": "t0827",
+  "en": "fluctuate",
+  "ar_eg": "يطلع وينزل / يتذبذب",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0898",
+  "en": "bluntly",
+  "ar_eg": "بصراحة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"بشكل حاد\" (sharply)"
+ },
+ {
+  "id": "t0925",
+  "en": "fall through the cracks",
+  "ar_eg": "يتنسي ويضيع",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI translated the idiom literally"
+ },
+ {
+  "id": "t0966",
+  "en": "things are getting on top of me",
+  "ar_eg": "حاسس إن الدنيا كابسة عليا",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"بتداس عليا\""
+ },
+ {
+  "id": "t1144",
+  "en": "take it with a grain of salt",
+  "ar_eg": "متاخدش الكلام ده على قلبك أوي",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1160",
+  "en": "I want to preface this by saying",
+  "ar_eg": "عايز أقول حاجة الأول",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1161",
+  "en": "leaves it up in the air",
+  "ar_eg": "بيسيب الموضوع معلّق",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1198",
+  "en": "endure the pain",
+  "ar_eg": "تحمّل الألم",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1201",
+  "en": "mental state / mood",
+  "ar_eg": "النفسية",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1204",
+  "en": "chickpea-sized",
+  "ar_eg": "قد حبة الحمص",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "common way patients describe size"
+ },
+ {
+  "id": "t1208",
+  "en": "certificate of appreciation",
+  "ar_eg": "شهادة تقدير",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1218",
+  "en": "just in case",
+  "ar_eg": "للاحتياط",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"لو لا قدر الله\" is off"
+ },
+ {
+  "id": "t1223",
+  "en": "falling short",
+  "ar_eg": "مش كفاية",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1229",
+  "en": "withstand",
+  "ar_eg": "يستحمل",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1232",
+  "en": "disregard",
+  "ar_eg": "متاخدش في بالك / تجاهل",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1236",
+  "en": "rummaging",
+  "ar_eg": "بيقلّب في الحاجات",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1242",
+  "en": "startle",
+  "ar_eg": "يخضّ",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1245",
+  "en": "incorporate",
+  "ar_eg": "يدخّل / يدمج",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1254",
+  "en": "touch base",
+  "ar_eg": "نتواصل / نطمن عليك",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1260",
+  "en": "errands",
+  "ar_eg": "مشاوير",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1264",
+  "en": "legumes",
+  "ar_eg": "بقوليات",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1265",
+  "en": "refined carbohydrates",
+  "ar_eg": "نشويات مكررة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1267",
+  "en": "distilled water",
+  "ar_eg": "مية مقطرة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1268",
+  "en": "language acquisition",
+  "ar_eg": "اكتساب اللغة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1273",
+  "en": "railing",
+  "ar_eg": "درابزين",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"سكة حديد\" (railway)"
+ },
+ {
+  "id": "t1277",
+  "en": "anticipate",
+  "ar_eg": "يتوقع",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1279",
+  "en": "deter",
+  "ar_eg": "يمنع / يردع",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1299",
+  "en": "I'll be frank",
+  "ar_eg": "هكون صريح معاك",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1301",
+  "en": "defer",
+  "ar_eg": "يأجل",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1311",
+  "en": "unlikely to be caused by",
+  "ar_eg": "غالبًا مش بسبب",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1314",
+  "en": "optimize",
+  "ar_eg": "يحسّن",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1328",
+  "en": "Q-tips",
+  "ar_eg": "أعواد قطن",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1333",
+  "en": "stubborn",
+  "ar_eg": "عنيد",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1335",
+  "en": "dairy",
+  "ar_eg": "ألبان",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1341",
+  "en": "he went back on his word",
+  "ar_eg": "رجع في كلامه",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1342",
+  "en": "whatsoever",
+  "ar_eg": "خالص / أيًا كان",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1343",
+  "en": "spam folder",
+  "ar_eg": "السبام / البريد المزعج",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1356",
+  "en": "bidet",
+  "ar_eg": "شطافة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1359",
+  "en": "poignant",
+  "ar_eg": "مؤثر",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1360",
+  "en": "common ground",
+  "ar_eg": "أرضية مشتركة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1361",
+  "en": "compromise",
+  "ar_eg": "حل وسط",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1362",
+  "en": "these things tend to inform one another",
+  "ar_eg": "الحاجات دي بتأثر في بعض",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1364",
+  "en": "city water or well water",
+  "ar_eg": "مية حكومة ولا مية بير",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1370",
+  "en": "ginger ale / clear soda",
+  "ar_eg": "مشروب غازي شفاف",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1371",
+  "en": "proofread",
+  "ar_eg": "يراجع لغويًا",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1381",
+  "en": "I will abide by his wishes",
+  "ar_eg": "هلتزم برغبته",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1386",
+  "en": "camera is very picky",
+  "ar_eg": "الكاميرا حساسة قوي",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI's version made no sense"
+ },
+ {
+  "id": "t1387",
+  "en": "dread",
+  "ar_eg": "يخاف من / مرعوب من",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1391",
+  "en": "loofah",
+  "ar_eg": "ليفة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1392",
+  "en": "coarse / rough",
+  "ar_eg": "خشن",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1399",
+  "en": "turmoil",
+  "ar_eg": "اضطراب / لخبطة",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1400",
+  "en": "override",
+  "ar_eg": "يتخطى / يلغي",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1407",
+  "en": "affiliated with",
+  "ar_eg": "تابع لـ",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1409",
+  "en": "raining cats and dogs",
+  "ar_eg": "بتمطر جامد",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"الدنيا بتسخن\" (getting hot)"
+ },
+ {
+  "id": "t1414",
+  "en": "I've held off on using this",
+  "ar_eg": "استنيت ومستخدمتش ده",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1423",
+  "en": "strenuous",
+  "ar_eg": "مجهد",
+  "domains": [
+   "general"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

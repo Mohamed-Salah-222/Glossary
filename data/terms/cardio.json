@@ -1,0 +1,276 @@
+[
+ {
+  "id": "t0126",
+  "en": "chest pain / chest pressure",
+  "ar_eg": "ألم في الصدر / تقل على الصدر",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0127",
+  "en": "palpitations",
+  "ar_eg": "خفقان / القلب بيدق بسرعة",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0128",
+  "en": "shortness of breath",
+  "ar_eg": "نهجان / ضيق نفس",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0129",
+  "en": "heart attack",
+  "ar_eg": "أزمة قلبية / جلطة في القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0130",
+  "en": "angina",
+  "ar_eg": "ذبحة صدرية",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0131",
+  "en": "arrhythmia / irregular heartbeat",
+  "ar_eg": "ضربات القلب مش منتظمة",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0132",
+  "en": "atrial fibrillation (AFib)",
+  "ar_eg": "رجفان أذيني",
+  "domains": [
+   "cardio",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0133",
+  "en": "heart failure",
+  "ar_eg": "ضعف في عضلة القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0134",
+  "en": "ejection fraction",
+  "ar_eg": "كفاءة ضخ القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0135",
+  "en": "high blood pressure (hypertension)",
+  "ar_eg": "ضغط عالي",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0136",
+  "en": "cholesterol",
+  "ar_eg": "الكوليسترول",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0137",
+  "en": "stent",
+  "ar_eg": "دعامة",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0138",
+  "en": "cardiac catheterization",
+  "ar_eg": "قسطرة قلب",
+  "domains": [
+   "cardio",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0139",
+  "en": "echocardiogram",
+  "ar_eg": "إيكو على القلب",
+  "domains": [
+   "cardio",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0140",
+  "en": "EKG / ECG",
+  "ar_eg": "رسم قلب",
+  "domains": [
+   "cardio",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0141",
+  "en": "stress test",
+  "ar_eg": "اختبار مجهود",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0142",
+  "en": "Holter monitor",
+  "ar_eg": "جهاز هولتر (رسم قلب ٢٤ ساعة)",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0143",
+  "en": "pacemaker",
+  "ar_eg": "منظم ضربات القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0144",
+  "en": "defibrillator (ICD)",
+  "ar_eg": "جهاز صدمات كهربا للقلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0145",
+  "en": "bypass surgery",
+  "ar_eg": "عملية تغيير شرايين (قلب مفتوح)",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0146",
+  "en": "blood thinner",
+  "ar_eg": "دوا سيولة",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0147",
+  "en": "heart valve",
+  "ar_eg": "صمام القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0148",
+  "en": "heart murmur",
+  "ar_eg": "نفخة في القلب",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0149",
+  "en": "swelling in the legs (edema)",
+  "ar_eg": "تورم في الرجلين",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0150",
+  "en": "lightheaded / dizzy",
+  "ar_eg": "دايخ",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0151",
+  "en": "fainting",
+  "ar_eg": "إغماء",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0152",
+  "en": "blocked arteries",
+  "ar_eg": "شرايين مسدودة",
+  "domains": [
+   "cardio"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

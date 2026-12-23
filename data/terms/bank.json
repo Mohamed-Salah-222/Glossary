@@ -1,0 +1,454 @@
+[
+ {
+  "id": "t0704",
+  "en": "account holder",
+  "ar_eg": "صاحب الحساب",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0705",
+  "en": "verify the last four digits of your Social Security number",
+  "ar_eg": "أكد آخر أربع أرقام من الرقم القومي الأمريكي (السوشيال)",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0706",
+  "en": "debit card / credit card",
+  "ar_eg": "كارت خصم / كارت ائتمان",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0707",
+  "en": "the card is frozen / blocked",
+  "ar_eg": "الكارت متوقف",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0708",
+  "en": "dispute a charge",
+  "ar_eg": "اعتراض على عملية",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0709",
+  "en": "pending transaction",
+  "ar_eg": "عملية لسه تحت التنفيذ",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0710",
+  "en": "available balance",
+  "ar_eg": "الرصيد المتاح",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0711",
+  "en": "minimum payment",
+  "ar_eg": "أقل مبلغ مطلوب تدفعه",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0712",
+  "en": "due date",
+  "ar_eg": "ميعاد السداد",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0713",
+  "en": "late fee",
+  "ar_eg": "غرامة تأخير",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0714",
+  "en": "interest rate (APR)",
+  "ar_eg": "نسبة الفايدة",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0715",
+  "en": "wire transfer",
+  "ar_eg": "تحويل بنكي",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0716",
+  "en": "direct deposit",
+  "ar_eg": "المرتب بينزل على الحساب مباشرة",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0717",
+  "en": "replacement card",
+  "ar_eg": "كارت بديل",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0718",
+  "en": "one-time passcode",
+  "ar_eg": "كود لمرة واحدة",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0719",
+  "en": "we will never ask for your PIN",
+  "ar_eg": "عمرنا ما هنطلب منك الرقم السري",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0720",
+  "en": "fraud department",
+  "ar_eg": "قسم الاحتيال",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0721",
+  "en": "close the account",
+  "ar_eg": "قفل الحساب",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0722",
+  "en": "I'm transferring you to",
+  "ar_eg": "هحولك على",
+  "domains": [
+   "bank"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0768",
+  "en": "overdraft protection",
+  "ar_eg": "حماية من السحب على المكشوف",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0769",
+  "en": "line of credit",
+  "ar_eg": "حد ائتماني",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0770",
+  "en": "delinquency",
+  "ar_eg": "تأخير في السداد",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"تقصير\""
+ },
+ {
+  "id": "t0771",
+  "en": "credit score",
+  "ar_eg": "تقييم ائتماني",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"عجز الائتمان\" (credit deficit)"
+ },
+ {
+  "id": "t0811",
+  "en": "money order",
+  "ar_eg": "حوالة بريدية",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0829",
+  "en": "routing number",
+  "ar_eg": "رقم توجيه البنك",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0844",
+  "en": "grace period",
+  "ar_eg": "فترة سماح",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0892",
+  "en": "arrears / past-due charges",
+  "ar_eg": "متأخرات على الفاتورة",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0893",
+  "en": "remaining balance",
+  "ar_eg": "الباقي عليك",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0961",
+  "en": "charged off (debt)",
+  "ar_eg": "اتشطب كدين معدوم",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1034",
+  "en": "account statement",
+  "ar_eg": "كشف حساب",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1042",
+  "en": "unauthorized charges",
+  "ar_eg": "عمليات سحب مش من عندك",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1043",
+  "en": "fraud claim",
+  "ar_eg": "بلاغ احتيال",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1138",
+  "en": "stocks, bonds, IRAs",
+  "ar_eg": "أسهم وسندات وحسابات تقاعد",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1167",
+  "en": "tax return",
+  "ar_eg": "الإقرار الضريبي",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1168",
+  "en": "W-2",
+  "ar_eg": "ورقة الدخل السنوي من الشغل",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1179",
+  "en": "budget billing plan",
+  "ar_eg": "خطة تقسيط الفاتورة",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1180",
+  "en": "credited back",
+  "ar_eg": "يترجعلك المبلغ",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1181",
+  "en": "billing cycle",
+  "ar_eg": "دورة الفاتورة",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1196",
+  "en": "checking vs savings account",
+  "ar_eg": "حساب جاري / حساب توفير",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1241",
+  "en": "processing fee",
+  "ar_eg": "رسوم معالجة",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1262",
+  "en": "reconnection fee",
+  "ar_eg": "رسوم إعادة التوصيل",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1346",
+  "en": "deposit",
+  "ar_eg": "إيداع",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1357",
+  "en": "surplus",
+  "ar_eg": "فائض",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1372",
+  "en": "security code (CVV)",
+  "ar_eg": "الرقم السري ورا الكارت",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1379",
+  "en": "fixed pension",
+  "ar_eg": "معاش ثابت",
+  "domains": [
+   "bank"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

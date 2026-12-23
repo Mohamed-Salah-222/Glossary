@@ -1,0 +1,4999 @@
+[
+ {
+  "id": "t0744",
+  "en": "scalp",
+  "ar_eg": "فروة الراس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0746",
+  "en": "loose stool",
+  "ar_eg": "براز لين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "better than \"the stool comes out soft\""
+ },
+ {
+  "id": "t0747",
+  "en": "the wound is oozing pus / festering",
+  "ar_eg": "الجرح بيقيّح",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0748",
+  "en": "tonsillectomy",
+  "ar_eg": "شيل اللوز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "\"she had her tonsils removed\""
+ },
+ {
+  "id": "t0749",
+  "en": "C. diff test",
+  "ar_eg": "تحليل كلوستريديوم ديفيسيل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "AI said \"clostridial analysis\"; the test is called C. diff"
+ },
+ {
+  "id": "t0750",
+  "en": "vertebrae",
+  "ar_eg": "فقرات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0751",
+  "en": "delirious / talking nonsense",
+  "ar_eg": "بيخرّف / بيهلوس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0752",
+  "en": "spine / spinal column",
+  "ar_eg": "العمود الفقري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0753",
+  "en": "intermittent",
+  "ar_eg": "متقطع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0754",
+  "en": "flat head (plagiocephaly)",
+  "ar_eg": "تسطح في الراس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0755",
+  "en": "ulcer",
+  "ar_eg": "قرحة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0756",
+  "en": "OB/GYN",
+  "ar_eg": "دكتور / دكتورة نسا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0757",
+  "en": "semen analysis",
+  "ar_eg": "تحليل سائل منوي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0758",
+  "en": "dental implant",
+  "ar_eg": "زراعة سنان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0761",
+  "en": "circumcision",
+  "ar_eg": "طهارة / ختان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0763",
+  "en": "ectopic pregnancy",
+  "ar_eg": "حمل خارج الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0764",
+  "en": "reduce the fracture / set the bone",
+  "ar_eg": "هنرجّع العضمة مكانها",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "\"straighten the bone\" = reduction"
+ },
+ {
+  "id": "t0765",
+  "en": "needle gauge",
+  "ar_eg": "مقاس الإبرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0766",
+  "en": "we'll apply heat first",
+  "ar_eg": "هنحطلك حرارة / كمادة سخنة الأول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"هنحط عليك النار\" (fire)"
+ },
+ {
+  "id": "t0767",
+  "en": "internal medicine",
+  "ar_eg": "باطنة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0772",
+  "en": "baclofen",
+  "ar_eg": "باكلوفين (مرخي عضلات)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0774",
+  "en": "seizure",
+  "ar_eg": "تشنجات / نوبة صرع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0775",
+  "en": "bowel movement",
+  "ar_eg": "دخول الحمام / التبرز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "\"how often does he have a bowel movement\""
+ },
+ {
+  "id": "t0776",
+  "en": "RhoGAM (anti-D shot)",
+  "ar_eg": "حقنة Anti-D للحامل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0779",
+  "en": "we're going to lower you down",
+  "ar_eg": "هننزّلك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"هنخذلك\" (we'll disappoint you)"
+ },
+ {
+  "id": "t0780",
+  "en": "prescription refill",
+  "ar_eg": "صرف الروشتة تاني",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0781",
+  "en": "screw (surgical hardware)",
+  "ar_eg": "مسمار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"زق\" (push)"
+ },
+ {
+  "id": "t0782",
+  "en": "put your feet in the stirrups",
+  "ar_eg": "حطي رجليكي في الحوامل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0783",
+  "en": "scoot down",
+  "ar_eg": "انزلي لتحت شوية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0784",
+  "en": "speculum",
+  "ar_eg": "منظار مهبلي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0785",
+  "en": "prenatal vitamins",
+  "ar_eg": "فيتامينات الحمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0786",
+  "en": "CRPS",
+  "ar_eg": "متلازمة الألم الموضعي المركب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0787",
+  "en": "rehab facility",
+  "ar_eg": "مركز تأهيل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0788",
+  "en": "speech therapy",
+  "ar_eg": "تخاطب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptian patients say تخاطب"
+ },
+ {
+  "id": "t0789",
+  "en": "physician assistant (PA)",
+  "ar_eg": "مساعد طبيب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0790",
+  "en": "flashes and floaters",
+  "ar_eg": "ومضات وخيوط قدام العين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0791",
+  "en": "visual field test",
+  "ar_eg": "اختبار مجال الرؤية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0792",
+  "en": "peripheral vision",
+  "ar_eg": "الرؤية الجانبية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0793",
+  "en": "foreskin",
+  "ar_eg": "الغلفة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0794",
+  "en": "fibrocystic breasts",
+  "ar_eg": "ثدي فيه تكيسات ليفية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0795",
+  "en": "maternal-fetal medicine (MFM)",
+  "ar_eg": "طب الأم والجنين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0796",
+  "en": "swallow study",
+  "ar_eg": "اختبار البلع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0797",
+  "en": "electrolytes",
+  "ar_eg": "الأملاح (صوديوم وبوتاسيوم)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0798",
+  "en": "postpartum",
+  "ar_eg": "بعد الولادة / فترة النفاس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0799",
+  "en": "palpitations",
+  "ar_eg": "خفقان / القلب بيدق جامد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0800",
+  "en": "hypothyroidism",
+  "ar_eg": "خمول الغدة الدرقية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptian patients say خمول الغدة"
+ },
+ {
+  "id": "t0801",
+  "en": "occupational therapy",
+  "ar_eg": "علاج وظيفي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0802",
+  "en": "diaper rash",
+  "ar_eg": "تسلخات الحفاضة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0803",
+  "en": "pessary",
+  "ar_eg": "حلقة مهبلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0804",
+  "en": "voiding",
+  "ar_eg": "التبول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0807",
+  "en": "glucose challenge test",
+  "ar_eg": "اختبار السكر للحامل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0809",
+  "en": "trimester",
+  "ar_eg": "تلت الحمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0810",
+  "en": "rooming-in",
+  "ar_eg": "البيبي يفضل معاكي في الأوضة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0812",
+  "en": "physical medicine and rehabilitation (PM&R)",
+  "ar_eg": "طب طبيعي وتأهيل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0813",
+  "en": "urology",
+  "ar_eg": "مسالك بولية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0814",
+  "en": "ferritin",
+  "ar_eg": "مخزون الحديد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0815",
+  "en": "urgent care",
+  "ar_eg": "عيادة طوارئ بسيطة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0816",
+  "en": "sedation",
+  "ar_eg": "تهدئة / تخدير خفيف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "sedation is lighter than general anesthesia"
+ },
+ {
+  "id": "t0817",
+  "en": "gait belt",
+  "ar_eg": "حزام المشي لمساعدة المريض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: not \"gate belt\""
+ },
+ {
+  "id": "t0818",
+  "en": "unsteadiness",
+  "ar_eg": "عدم اتزان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0819",
+  "en": "albuterol inhaler",
+  "ar_eg": "بخاخة الأزمة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0820",
+  "en": "wheezing",
+  "ar_eg": "صفير في الصدر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0821",
+  "en": "endocrinologist",
+  "ar_eg": "دكتور غدد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0823",
+  "en": "discharge papers",
+  "ar_eg": "ورق الخروج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0824",
+  "en": "behavioral health",
+  "ar_eg": "الصحة النفسية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0825",
+  "en": "umbilical cord",
+  "ar_eg": "الحبل السري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0826",
+  "en": "immature lungs",
+  "ar_eg": "رئة لسه مكتملتش",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0828",
+  "en": "NICU",
+  "ar_eg": "حضانة العناية المركزة للمواليد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0830",
+  "en": "transplant evaluation",
+  "ar_eg": "تقييم للزرع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0831",
+  "en": "stress test",
+  "ar_eg": "اختبار المجهود",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0832",
+  "en": "colonoscopy",
+  "ar_eg": "منظار القولون",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0833",
+  "en": "get listed for transplant",
+  "ar_eg": "يتحط على قائمة الزرع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0834",
+  "en": "rheumatology",
+  "ar_eg": "روماتيزم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0835",
+  "en": "anti-rejection medication",
+  "ar_eg": "أدوية ضد الرفض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0836",
+  "en": "suture removal",
+  "ar_eg": "فك الغرز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0838",
+  "en": "hospital admission",
+  "ar_eg": "دخول المستشفى",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0839",
+  "en": "developmental milestone",
+  "ar_eg": "مرحلة نمو",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"معلم\" (landmark)"
+ },
+ {
+  "id": "t0840",
+  "en": "hysterectomy",
+  "ar_eg": "استئصال الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0841",
+  "en": "maintenance medication",
+  "ar_eg": "دوا مستمر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0842",
+  "en": "hepatitis panel",
+  "ar_eg": "تحاليل الفيروسات الكبدية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0845",
+  "en": "hardware (screws and plates)",
+  "ar_eg": "مسامير وشرائح",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0848",
+  "en": "annual wellness visit",
+  "ar_eg": "الكشف السنوي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0852",
+  "en": "nursing home",
+  "ar_eg": "دار رعاية مسنين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0853",
+  "en": "preventive care",
+  "ar_eg": "رعاية وقائية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0854",
+  "en": "shingles",
+  "ar_eg": "الحزام الناري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0855",
+  "en": "COPD",
+  "ar_eg": "السدة الرئوية / انسداد رئوي مزمن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0856",
+  "en": "congestive heart failure",
+  "ar_eg": "هبوط / ضعف في عضلة القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0857",
+  "en": "coronary artery disease",
+  "ar_eg": "مرض الشريان التاجي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0858",
+  "en": "sickle cell disease",
+  "ar_eg": "أنيميا الخلايا المنجلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0859",
+  "en": "end-stage renal disease (ESRD)",
+  "ar_eg": "فشل كلوي في المرحلة الأخيرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0860",
+  "en": "CPAP",
+  "ar_eg": "جهاز سي باب للتنفس وقت النوم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0861",
+  "en": "nebulizer",
+  "ar_eg": "جهاز البخار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0862",
+  "en": "incontinence",
+  "ar_eg": "سلس بول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0864",
+  "en": "epidural",
+  "ar_eg": "إبرة الضهر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0865",
+  "en": "PEG tube",
+  "ar_eg": "أنبوبة تغذية على المعدة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0871",
+  "en": "labor and delivery (L&D)",
+  "ar_eg": "قسم الولادة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0872",
+  "en": "cardiac rehab",
+  "ar_eg": "تأهيل القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0873",
+  "en": "outpatient (OP) appointment",
+  "ar_eg": "ميعاد عيادة خارجية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0876",
+  "en": "trigger finger / trigger thumb",
+  "ar_eg": "الإصبع الزنادي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0877",
+  "en": "prenatal intake",
+  "ar_eg": "أول زيارة متابعة حمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0878",
+  "en": "metabolic disorder",
+  "ar_eg": "اضطراب في التمثيل الغذائي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0879",
+  "en": "genital herpes",
+  "ar_eg": "هربس تناسلي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0880",
+  "en": "recreational drugs",
+  "ar_eg": "مخدرات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0882",
+  "en": "salpingectomy",
+  "ar_eg": "استئصال قناة فالوب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0883",
+  "en": "transplant workup",
+  "ar_eg": "فحوصات ما قبل الزرع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0884",
+  "en": "urinary retention",
+  "ar_eg": "احتباس بول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0885",
+  "en": "pulmonary hypertension",
+  "ar_eg": "ضغط عالي على الرئة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0886",
+  "en": "upper endoscopy (EGD)",
+  "ar_eg": "منظار علوي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0887",
+  "en": "intubation",
+  "ar_eg": "تركيب أنبوبة تنفس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "\"putting a breathing tube down\""
+ },
+ {
+  "id": "t0888",
+  "en": "malignant hyperthermia",
+  "ar_eg": "فرط الحرارة الخبيث (رد فعل للبنج)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0889",
+  "en": "spinal anesthesia",
+  "ar_eg": "بنج نصفي / بنج في الضهر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI wrote \"بنى\" (garbage)"
+ },
+ {
+  "id": "t0890",
+  "en": "seizure disorder",
+  "ar_eg": "صرع / اضطراب تشنجات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0894",
+  "en": "IV hydration",
+  "ar_eg": "محاليل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0895",
+  "en": "QuantiFERON test (TB blood test)",
+  "ar_eg": "تحليل دم للدرن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI wrote \"quadrifuron\", that test doesn't exist"
+ },
+ {
+  "id": "t0896",
+  "en": "latent TB",
+  "ar_eg": "درن كامن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0897",
+  "en": "baseline",
+  "ar_eg": "قياس مبدئي للمقارنة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0899",
+  "en": "sprain / twisted my leg",
+  "ar_eg": "رجلي اتلوت / التواء",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0900",
+  "en": "meniscus tear",
+  "ar_eg": "قطع في الغضروف الهلالي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0901",
+  "en": "mild knee osteoarthritis",
+  "ar_eg": "خشونة بسيطة في الركبة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0902",
+  "en": "calf",
+  "ar_eg": "سمانة الرجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"ربلة الساق\" (textbook), Egyptians say سمانة"
+ },
+ {
+  "id": "t0903",
+  "en": "mammogram",
+  "ar_eg": "أشعة ماموجرام على الثدي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0904",
+  "en": "dentures",
+  "ar_eg": "طقم سنان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0905",
+  "en": "underlying problem",
+  "ar_eg": "مشكلة أساسية ورا العرض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0907",
+  "en": "gastric sleeve",
+  "ar_eg": "تكميم معدة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0908",
+  "en": "hemoglobin A1c",
+  "ar_eg": "السكر التراكمي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptian patients call it السكر التراكمي"
+ },
+ {
+  "id": "t0909",
+  "en": "midwife",
+  "ar_eg": "داية / قابلة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0911",
+  "en": "ejaculation",
+  "ar_eg": "قذف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0912",
+  "en": "lipid panel",
+  "ar_eg": "تحليل دهون",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0913",
+  "en": "bilateral",
+  "ar_eg": "في الناحيتين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0914",
+  "en": "sutures / stitches",
+  "ar_eg": "غرز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0915",
+  "en": "intact",
+  "ar_eg": "سليم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0916",
+  "en": "incontinent",
+  "ar_eg": "مش قادر يتحكم في البول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "dup of 129"
+ },
+ {
+  "id": "t0917",
+  "en": "urinary catheter",
+  "ar_eg": "قسطرة بول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0918",
+  "en": "skilled nursing facility (SNF)",
+  "ar_eg": "دار تمريض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0919",
+  "en": "hospice",
+  "ar_eg": "رعاية نهاية الحياة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"رعاية تلطيفية\" which is palliative care, a different service"
+ },
+ {
+  "id": "t0920",
+  "en": "immunosuppressants",
+  "ar_eg": "أدوية مثبطة للمناعة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0921",
+  "en": "GI bug / stomach bug",
+  "ar_eg": "نزلة معوية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0922",
+  "en": "sublingual",
+  "ar_eg": "تحت اللسان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0923",
+  "en": "oral food challenge (PO challenge)",
+  "ar_eg": "تجربة أكل بالبق تحت الملاحظة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"تحدي الفم\""
+ },
+ {
+  "id": "t0924",
+  "en": "spasm",
+  "ar_eg": "تقلص / شد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0926",
+  "en": "narcotic",
+  "ar_eg": "مسكن مخدر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0927",
+  "en": "black tarry stool",
+  "ar_eg": "براز أسود زي القطران",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0928",
+  "en": "UTI",
+  "ar_eg": "التهاب مسالك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0929",
+  "en": "cervical check / dilated",
+  "ar_eg": "كشف على عنق الرحم / فاتحة كام صباع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0930",
+  "en": "labor induction",
+  "ar_eg": "طلق صناعي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0931",
+  "en": "emphysema",
+  "ar_eg": "انتفاخ الرئة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI heard \"fissima\""
+ },
+ {
+  "id": "t0932",
+  "en": "dialysis",
+  "ar_eg": "غسيل كلى",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0933",
+  "en": "lesion",
+  "ar_eg": "قرحة / بقعة / إصابة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0937",
+  "en": "discectomy",
+  "ar_eg": "عملية غضروف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0938",
+  "en": "ERCP",
+  "ar_eg": "منظار القنوات المرارية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0939",
+  "en": "triglycerides",
+  "ar_eg": "الدهون الثلاثية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0940",
+  "en": "tetanus shot",
+  "ar_eg": "حقنة التيتانوس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0941",
+  "en": "cavities / tooth decay",
+  "ar_eg": "تسوس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0942",
+  "en": "molars",
+  "ar_eg": "ضروس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0943",
+  "en": "prosthesis",
+  "ar_eg": "طرف صناعي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0944",
+  "en": "suctioning",
+  "ar_eg": "شفط الإفرازات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0945",
+  "en": "DEXA scan",
+  "ar_eg": "أشعة هشاشة العظام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0946",
+  "en": "hiatal hernia",
+  "ar_eg": "فتق في الحجاب الحاجز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0947",
+  "en": "tracheostomy",
+  "ar_eg": "فتحة في الرقبة للتنفس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0948",
+  "en": "aspiration",
+  "ar_eg": "الأكل بيدخل على الرئة / شرقة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0949",
+  "en": "PVCs",
+  "ar_eg": "ضربات زيادة في القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0950",
+  "en": "chills",
+  "ar_eg": "رعشة / قشعريرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0951",
+  "en": "groin",
+  "ar_eg": "أصل الفخد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0952",
+  "en": "threw your back out",
+  "ar_eg": "ضهرك اتشد / اتلوى",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"اتخلع\" (dislocated)"
+ },
+ {
+  "id": "t0954",
+  "en": "pelvis",
+  "ar_eg": "الحوض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0955",
+  "en": "placental abruption",
+  "ar_eg": "انفصال المشيمة بدري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0959",
+  "en": "bariatric surgery",
+  "ar_eg": "عمليات السمنة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0960",
+  "en": "bowel obstruction",
+  "ar_eg": "انسداد معوي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0962",
+  "en": "pulmonologist",
+  "ar_eg": "دكتور صدر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0963",
+  "en": "uterine cancer",
+  "ar_eg": "سرطان الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0964",
+  "en": "water retention",
+  "ar_eg": "احتباس مية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0965",
+  "en": "fibroids",
+  "ar_eg": "ورم ليفي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"الألياف الرحمية\""
+ },
+ {
+  "id": "t0967",
+  "en": "cervical spine",
+  "ar_eg": "فقرات الرقبة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0968",
+  "en": "degenerative changes",
+  "ar_eg": "خشونة / تآكل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0969",
+  "en": "candidate for surgery",
+  "ar_eg": "ينفع يعمل العملية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0970",
+  "en": "flush the IV",
+  "ar_eg": "نغسل الكانيولا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0971",
+  "en": "cystoscopy",
+  "ar_eg": "منظار المثانة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0973",
+  "en": "biopsy",
+  "ar_eg": "عينة / خزعة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0974",
+  "en": "warts",
+  "ar_eg": "سنط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"ثآليل\" (textbook); Egyptians say سنط"
+ },
+ {
+  "id": "t0975",
+  "en": "nail fungus",
+  "ar_eg": "فطريات الضوافر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0976",
+  "en": "vestibular testing",
+  "ar_eg": "فحوصات الاتزان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0982",
+  "en": "home care services",
+  "ar_eg": "رعاية منزلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0983",
+  "en": "tuberculosis",
+  "ar_eg": "درن / سل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0984",
+  "en": "endometrial ablation",
+  "ar_eg": "كي بطانة الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: ablation = كي, not استئصال"
+ },
+ {
+  "id": "t0985",
+  "en": "spotting",
+  "ar_eg": "تنقيط دم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0986",
+  "en": "how far along are you?",
+  "ar_eg": "إنتي في الشهر الكام؟",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0987",
+  "en": "ovary",
+  "ar_eg": "مبيض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0988",
+  "en": "lactation consultant",
+  "ar_eg": "أخصائية رضاعة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0989",
+  "en": "congenital heart disease",
+  "ar_eg": "عيب خلقي في القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0990",
+  "en": "ambulation",
+  "ar_eg": "المشي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0992",
+  "en": "bruises",
+  "ar_eg": "كدمات / بقع زرقا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0993",
+  "en": "bleeding gums",
+  "ar_eg": "نزيف من اللثة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0994",
+  "en": "lens implant (cataract surgery)",
+  "ar_eg": "زرع عدسة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0995",
+  "en": "wrist splint",
+  "ar_eg": "جبيرة للرسغ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0996",
+  "en": "obstetric history",
+  "ar_eg": "تاريخ الحمل والولادة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0997",
+  "en": "myomectomy",
+  "ar_eg": "استئصال الورم الليفي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0998",
+  "en": "uterine lining (endometrium)",
+  "ar_eg": "بطانة الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0999",
+  "en": "definitive treatment",
+  "ar_eg": "علاج نهائي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1000",
+  "en": "NSAIDs (ibuprofen etc.)",
+  "ar_eg": "مسكنات مضادة للالتهاب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1001",
+  "en": "laparoscopic surgery",
+  "ar_eg": "عملية بالمنظار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1002",
+  "en": "hysteroscopy",
+  "ar_eg": "منظار رحمي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1003",
+  "en": "cervix",
+  "ar_eg": "عنق الرحم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1004",
+  "en": "bowel prep",
+  "ar_eg": "تحضير القولون (الملين قبل المنظار)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1005",
+  "en": "I feel lightheaded",
+  "ar_eg": "حاسس بهبوط / دوخة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1006",
+  "en": "attending physician",
+  "ar_eg": "الطبيب المسؤول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "\"precepting attending\" = supervising doctor"
+ },
+ {
+  "id": "t1007",
+  "en": "growth percentile",
+  "ar_eg": "منحنى النمو / النسبة المئوية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1008",
+  "en": "contagious",
+  "ar_eg": "معدي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1009",
+  "en": "flare-up",
+  "ar_eg": "نوبة / الأعراض هاجت",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1010",
+  "en": "sciatic nerve",
+  "ar_eg": "عرق النسا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1011",
+  "en": "stiffness",
+  "ar_eg": "تيبّس / خشكة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1012",
+  "en": "gastroenterologist",
+  "ar_eg": "دكتور جهاز هضمي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1013",
+  "en": "podiatrist",
+  "ar_eg": "دكتور قدم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1014",
+  "en": "G-tube",
+  "ar_eg": "أنبوبة تغذية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1015",
+  "en": "anorexia",
+  "ar_eg": "فقدان الشهية العصبي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "anorexia nervosa is the eating disorder, not just low appetite"
+ },
+ {
+  "id": "t1016",
+  "en": "bulimia",
+  "ar_eg": "الشره المرضي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1017",
+  "en": "dental bridge",
+  "ar_eg": "كوبري سنان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: Egyptian dental term is كوبري"
+ },
+ {
+  "id": "t1018",
+  "en": "clear you for surgery",
+  "ar_eg": "يدّيك الموافقة الطبية للعملية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1019",
+  "en": "PCP (primary care provider)",
+  "ar_eg": "دكتور الرعاية الأولية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1020",
+  "en": "aortic dilation",
+  "ar_eg": "تمدد في الشريان الأورطي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1021",
+  "en": "coronary stent",
+  "ar_eg": "دعامة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1022",
+  "en": "GLP-1 medications",
+  "ar_eg": "أدوية التخسيس زي أوزمبيك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1023",
+  "en": "uncontrolled diabetes",
+  "ar_eg": "السكر مش منضبط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1024",
+  "en": "head circumference",
+  "ar_eg": "محيط الراس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1025",
+  "en": "scoot back",
+  "ar_eg": "ارجع لورا شوية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1026",
+  "en": "immunizations",
+  "ar_eg": "تطعيمات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1027",
+  "en": "tooth extraction",
+  "ar_eg": "خلع سنة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1028",
+  "en": "abscess",
+  "ar_eg": "خُراج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1029",
+  "en": "twilight sedation",
+  "ar_eg": "تخدير نص واعي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1031",
+  "en": "glaucoma",
+  "ar_eg": "مية زرقا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptian patients say المية الزرقا"
+ },
+ {
+  "id": "t1032",
+  "en": "cataracts",
+  "ar_eg": "مية بيضا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1033",
+  "en": "swollen glands",
+  "ar_eg": "غدد وارمة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1035",
+  "en": "contrast dye",
+  "ar_eg": "صبغة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1036",
+  "en": "chest tightness",
+  "ar_eg": "كتمة / ضيق في الصدر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: Egyptians say كتمة"
+ },
+ {
+  "id": "t1037",
+  "en": "yeast infection",
+  "ar_eg": "فطريات مهبلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1038",
+  "en": "lethargy",
+  "ar_eg": "خمول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1039",
+  "en": "ejection fraction (\"heart squeeze\")",
+  "ar_eg": "قوة ضخ القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1040",
+  "en": "cartilage / knee gel injection",
+  "ar_eg": "حقنة غضروف (زيت الركبة)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1041",
+  "en": "chickenpox",
+  "ar_eg": "جديري مية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1044",
+  "en": "insulin pens",
+  "ar_eg": "أقلام الإنسولين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1055",
+  "en": "lumbar fusion",
+  "ar_eg": "تثبيت فقرات أسفل الضهر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"اندماج\" is wrong in surgical context"
+ },
+ {
+  "id": "t1056",
+  "en": "decompression",
+  "ar_eg": "فك الضغط عن العصب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1057",
+  "en": "curvature / scoliosis",
+  "ar_eg": "انحراف في العمود الفقري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1058",
+  "en": "remove the hardware",
+  "ar_eg": "شيل الشرائح والمسامير",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1059",
+  "en": "physiatry",
+  "ar_eg": "طب طبيعي وتأهيل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1060",
+  "en": "opioid pain medication",
+  "ar_eg": "مسكن أفيوني",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1061",
+  "en": "bedwetting",
+  "ar_eg": "التبول اللاإرادي بالليل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1062",
+  "en": "diuretic",
+  "ar_eg": "مدر بول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1063",
+  "en": "early intervention",
+  "ar_eg": "التدخل المبكر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1064",
+  "en": "tree nut allergy",
+  "ar_eg": "حساسية المكسرات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1065",
+  "en": "late period",
+  "ar_eg": "تأخير في الدورة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1066",
+  "en": "compress (warm/cold)",
+  "ar_eg": "كمادة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1067",
+  "en": "bile duct stone",
+  "ar_eg": "حصوة في القناة المرارية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1068",
+  "en": "occupational therapist (OT)",
+  "ar_eg": "أخصائي علاج وظيفي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1070",
+  "en": "he limps",
+  "ar_eg": "بيعرج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1071",
+  "en": "rheumatoid arthritis",
+  "ar_eg": "روماتويد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1072",
+  "en": "immunocompromised",
+  "ar_eg": "مناعته ضعيفة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1073",
+  "en": "growth plates",
+  "ar_eg": "مراكز النمو في العضم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1074",
+  "en": "stress fracture",
+  "ar_eg": "شرخ إجهادي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1075",
+  "en": "rule out",
+  "ar_eg": "نستبعد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1077",
+  "en": "claustrophobic",
+  "ar_eg": "عنده فوبيا الأماكن المقفولة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1078",
+  "en": "treatment regimen",
+  "ar_eg": "نظام العلاج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1079",
+  "en": "home health aide",
+  "ar_eg": "مساعد رعاية منزلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1080",
+  "en": "urinary dribbling",
+  "ar_eg": "تنقيط بول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1081",
+  "en": "airway",
+  "ar_eg": "مجرى التنفس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1082",
+  "en": "RSV",
+  "ar_eg": "الفيروس المخلوي التنفسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1084",
+  "en": "melasma",
+  "ar_eg": "كلف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1085",
+  "en": "cholestasis of pregnancy",
+  "ar_eg": "ركود صفراوي في الحمل (هرش)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1086",
+  "en": "glue ear",
+  "ar_eg": "سوايل ورا طبلة الودن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"صمغ في الاذن\""
+ },
+ {
+  "id": "t1088",
+  "en": "plantar fasciitis",
+  "ar_eg": "التهاب أوتار باطن الرجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1091",
+  "en": "concussion",
+  "ar_eg": "ارتجاج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1092",
+  "en": "post-concussion syndrome",
+  "ar_eg": "أعراض ما بعد الارتجاج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1093",
+  "en": "turn onto your stomach",
+  "ar_eg": "نام على بطنك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1094",
+  "en": "stretcher",
+  "ar_eg": "نقالة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1095",
+  "en": "pinched nerve",
+  "ar_eg": "عصب مقروص / مضغوط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1096",
+  "en": "degenerative process",
+  "ar_eg": "عملية تآكل / خشونة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1097",
+  "en": "labor (childbirth)",
+  "ar_eg": "ولادة / الطلق",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1098",
+  "en": "cramps in your calves when you walk",
+  "ar_eg": "شد في السمانة لما تمشي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1101",
+  "en": "acupuncture",
+  "ar_eg": "إبر صينية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptians say الإبر الصينية"
+ },
+ {
+  "id": "t1103",
+  "en": "dull, sharp, stabbing, throbbing (pain)",
+  "ar_eg": "وجع تقيل، حاد، زي السكينة، بيزق",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "pain descriptors; drill these together"
+ },
+ {
+  "id": "t1104",
+  "en": "coronary calcium score",
+  "ar_eg": "نسبة الكالسيوم في شرايين القلب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1105",
+  "en": "plaque (arterial)",
+  "ar_eg": "ترسبات دهون في الشرايين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1106",
+  "en": "hereditary cancer / genetic screening",
+  "ar_eg": "سرطان وراثي / فحص جيني",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1109",
+  "en": "compression bandage",
+  "ar_eg": "رباط ضاغط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1110",
+  "en": "gauze",
+  "ar_eg": "شاش",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1111",
+  "en": "dental crown",
+  "ar_eg": "طربوش / تلبيسة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1112",
+  "en": "breech baby",
+  "ar_eg": "البيبي مقعدي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1113",
+  "en": "sedative",
+  "ar_eg": "مهدئ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1114",
+  "en": "neurologist",
+  "ar_eg": "دكتور مخ وأعصاب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1115",
+  "en": "laxative",
+  "ar_eg": "ملين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1116",
+  "en": "dry mouth",
+  "ar_eg": "ريقي ناشف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1117",
+  "en": "internist",
+  "ar_eg": "دكتور باطنة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1118",
+  "en": "polyp",
+  "ar_eg": "لحمية / زوائد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1119",
+  "en": "benign tumor",
+  "ar_eg": "ورم حميد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1121",
+  "en": "fatigue",
+  "ar_eg": "إرهاق",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1122",
+  "en": "hypotension",
+  "ar_eg": "ضغط واطي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1123",
+  "en": "cyst on the eyelid (chalazion)",
+  "ar_eg": "كيس على جفن العين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1124",
+  "en": "orthopedist",
+  "ar_eg": "دكتور عظام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1125",
+  "en": "malignant",
+  "ar_eg": "خبيث",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1126",
+  "en": "testicle",
+  "ar_eg": "خصية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1128",
+  "en": "skin graft",
+  "ar_eg": "ترقيع جلد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1129",
+  "en": "premenstrual syndrome (PMS)",
+  "ar_eg": "أعراض ما قبل الدورة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1130",
+  "en": "invasive (procedure)",
+  "ar_eg": "تدخلي / بفتح",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1131",
+  "en": "iron infusion",
+  "ar_eg": "حقن حديد في الوريد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1132",
+  "en": "egg retrieval",
+  "ar_eg": "سحب البويضات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"harvest for eggs\""
+ },
+ {
+  "id": "t1133",
+  "en": "frothy urine",
+  "ar_eg": "بول فيه رغوة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1134",
+  "en": "triage",
+  "ar_eg": "فرز الحالات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1135",
+  "en": "prematurity",
+  "ar_eg": "ولادة مبتسرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1136",
+  "en": "root canal",
+  "ar_eg": "علاج عصب / حشو عصب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1137",
+  "en": "temporary filling",
+  "ar_eg": "حشو مؤقت",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1140",
+  "en": "meningitis",
+  "ar_eg": "التهاب السحايا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1141",
+  "en": "brain aneurysm",
+  "ar_eg": "تمدد في شريان المخ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1142",
+  "en": "cardiovascular",
+  "ar_eg": "القلب والأوعية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1143",
+  "en": "carotid artery",
+  "ar_eg": "الشريان السباتي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1145",
+  "en": "rectal pain",
+  "ar_eg": "ألم في الشرج",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1146",
+  "en": "flank pain",
+  "ar_eg": "ألم في الجنب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1147",
+  "en": "requisition (lab order)",
+  "ar_eg": "طلب تحاليل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1149",
+  "en": "outpatient",
+  "ar_eg": "عيادة خارجية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1150",
+  "en": "paralysis",
+  "ar_eg": "شلل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1151",
+  "en": "hamstring",
+  "ar_eg": "العضلة الخلفية للفخد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1152",
+  "en": "physiatrist",
+  "ar_eg": "دكتور طب طبيعي وتأهيل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1153",
+  "en": "NIPT",
+  "ar_eg": "تحليل دم للجنين (الكروموسومات)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1154",
+  "en": "calculus / tartar",
+  "ar_eg": "جير السنان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1155",
+  "en": "cystic fibrosis",
+  "ar_eg": "تليف كيسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1156",
+  "en": "fetal cardiac activity",
+  "ar_eg": "نبض الجنين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1157",
+  "en": "dating ultrasound",
+  "ar_eg": "سونار لتحديد عمر الحمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1158",
+  "en": "fibrosis",
+  "ar_eg": "تليف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1159",
+  "en": "hepatic steatosis (fatty liver)",
+  "ar_eg": "دهون على الكبد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI heard \"stethosis\""
+ },
+ {
+  "id": "t1162",
+  "en": "scarring",
+  "ar_eg": "تليف / ندبات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1163",
+  "en": "irritable bowel",
+  "ar_eg": "قولون عصبي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1164",
+  "en": "grind your teeth",
+  "ar_eg": "بتجزّ على سنانك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"صر\" is textbook"
+ },
+ {
+  "id": "t1165",
+  "en": "breast engorgement",
+  "ar_eg": "احتقان الثدي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1169",
+  "en": "strep throat",
+  "ar_eg": "التهاب لوز بكتيري",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1170",
+  "en": "nasal septum / turbinates",
+  "ar_eg": "الحاجز الأنفي / القرنيات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1171",
+  "en": "cirrhosis",
+  "ar_eg": "تليف كبدي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1172",
+  "en": "PICC line",
+  "ar_eg": "قسطرة وريدية طرفية مركزية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"pick line\""
+ },
+ {
+  "id": "t1173",
+  "en": "nephropathy / retinopathy",
+  "ar_eg": "اعتلال الكلى / اعتلال الشبكية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1174",
+  "en": "hypoglycemia",
+  "ar_eg": "هبوط السكر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1175",
+  "en": "congestion",
+  "ar_eg": "احتقان / زكام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1176",
+  "en": "whooping cough",
+  "ar_eg": "السعال الديكي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1177",
+  "en": "measles, mumps",
+  "ar_eg": "الحصبة، النكاف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1178",
+  "en": "compression socks",
+  "ar_eg": "شرابات ضغط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1182",
+  "en": "bronchoscopy",
+  "ar_eg": "منظار الشعب الهوائية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1183",
+  "en": "canker sore",
+  "ar_eg": "قرحة في البق",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1186",
+  "en": "saline",
+  "ar_eg": "محلول ملح",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1187",
+  "en": "gastric bypass",
+  "ar_eg": "تحويل مسار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1188",
+  "en": "dumping syndrome",
+  "ar_eg": "متلازمة الإغراق بعد التكميم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1189",
+  "en": "amniocentesis",
+  "ar_eg": "بزل السائل الأمنيوسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1190",
+  "en": "carrier screening",
+  "ar_eg": "فحص الحامل للجين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1191",
+  "en": "mucus",
+  "ar_eg": "بلغم / مخاط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1192",
+  "en": "flushed (feeling)",
+  "ar_eg": "حاسس بسخونية في وشك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1193",
+  "en": "orthostatic hypotension",
+  "ar_eg": "هبوط الضغط لما تقوم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1194",
+  "en": "nearsightedness",
+  "ar_eg": "قصر نظر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"shortness of eyesight\" isn't a term"
+ },
+ {
+  "id": "t1195",
+  "en": "hematology",
+  "ar_eg": "أمراض الدم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1197",
+  "en": "groggy",
+  "ar_eg": "مدروخ / مش فايق",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1200",
+  "en": "sedentary",
+  "ar_eg": "قليل الحركة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1202",
+  "en": "painkillers / analgesics",
+  "ar_eg": "مسكنات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1203",
+  "en": "pimples / acne",
+  "ar_eg": "حبوب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1205",
+  "en": "excessive sleepiness and brain fog",
+  "ar_eg": "عايز أنام بشكل مش طبيعي ومش قادر أركز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1206",
+  "en": "ribs",
+  "ar_eg": "ضلوع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1207",
+  "en": "broken / fragmented sleep",
+  "ar_eg": "نوم متقطع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1209",
+  "en": "filling (dental)",
+  "ar_eg": "حشو",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1216",
+  "en": "flaking",
+  "ar_eg": "تقشير",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1220",
+  "en": "cognitive ability",
+  "ar_eg": "قدرات إدراكية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1221",
+  "en": "lumpy",
+  "ar_eg": "فيه كتل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1224",
+  "en": "alkaline phosphatase",
+  "ar_eg": "الفوسفاتيز القلوي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1225",
+  "en": "dysregulated",
+  "ar_eg": "مش منتظم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1226",
+  "en": "statin (atorvastatin)",
+  "ar_eg": "دوا الكوليسترول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1227",
+  "en": "burping",
+  "ar_eg": "تكريع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "Egyptian word is تكريع"
+ },
+ {
+  "id": "t1228",
+  "en": "dominant hand",
+  "ar_eg": "الإيد اللي بتكتب بيها",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1230",
+  "en": "TPO antibodies",
+  "ar_eg": "أجسام مضادة للغدة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1231",
+  "en": "picky eater",
+  "ar_eg": "بيتنقّى في الأكل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"شرهين\" (gluttonous), the opposite"
+ },
+ {
+  "id": "t1233",
+  "en": "bassinet",
+  "ar_eg": "سرير البيبي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1235",
+  "en": "numbing cream",
+  "ar_eg": "كريم مخدر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1237",
+  "en": "uncross your legs",
+  "ar_eg": "فك رجليك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1239",
+  "en": "breast pump",
+  "ar_eg": "شفاطة لبن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1240",
+  "en": "bone-anchored hearing aid",
+  "ar_eg": "سماعة مثبتة في العضم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1243",
+  "en": "tummy time",
+  "ar_eg": "وقت البيبي على بطنه",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1244",
+  "en": "swaddle",
+  "ar_eg": "يلفّ البيبي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1250",
+  "en": "Hoyer lift",
+  "ar_eg": "ونش رفع المريض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1251",
+  "en": "bedside commode",
+  "ar_eg": "كرسي حمام جنب السرير",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1255",
+  "en": "clamp it",
+  "ar_eg": "نقفله بالكلامب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1256",
+  "en": "rectal thermometer",
+  "ar_eg": "ترمومتر شرجي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1257",
+  "en": "soreness",
+  "ar_eg": "وجع / تعب في العضلات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1258",
+  "en": "nurse rounding",
+  "ar_eg": "مرور التمريض",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1259",
+  "en": "poison ivy",
+  "ar_eg": "نبات اللبلاب السام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1261",
+  "en": "sinus rinse",
+  "ar_eg": "غسول الجيوب الأنفية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1263",
+  "en": "occupational medicine",
+  "ar_eg": "طب العمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1266",
+  "en": "humidifier",
+  "ar_eg": "جهاز ترطيب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1270",
+  "en": "lancet / lancing device",
+  "ar_eg": "جهاز الوخز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1271",
+  "en": "respiratory therapist",
+  "ar_eg": "أخصائي علاج تنفسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1272",
+  "en": "phosphate binder",
+  "ar_eg": "دوا بيمسك الفوسفات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1274",
+  "en": "penile shrinkage",
+  "ar_eg": "صغر في حجم العضو",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1276",
+  "en": "forearm",
+  "ar_eg": "الساعد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1280",
+  "en": "underpads and briefs",
+  "ar_eg": "مفارش وحفاضات كبار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI's version was nonsense"
+ },
+ {
+  "id": "t1281",
+  "en": "valley fever (coccidioidomycosis)",
+  "ar_eg": "عدوى فطرية في الرئة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1282",
+  "en": "viral syndrome",
+  "ar_eg": "عدوى فيروسية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1284",
+  "en": "ABA therapy",
+  "ar_eg": "علاج تحليل السلوك التطبيقي (للتوحد)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1285",
+  "en": "gum swelling",
+  "ar_eg": "ورم في اللثة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1288",
+  "en": "grab bars",
+  "ar_eg": "مسكات في الحمام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1289",
+  "en": "sigmoidoscopy",
+  "ar_eg": "منظار القولون السيني",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1290",
+  "en": "Cologuard",
+  "ar_eg": "تحليل براز للكشف عن سرطان القولون",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1291",
+  "en": "mouthwash",
+  "ar_eg": "غسول فم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1294",
+  "en": "I choked while nursing",
+  "ar_eg": "شرقت وأنا برضّع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1295",
+  "en": "probiotic",
+  "ar_eg": "بروبيوتيك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1296",
+  "en": "sedating medication",
+  "ar_eg": "أدوية بتنيّم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1297",
+  "en": "antifungal",
+  "ar_eg": "مضاد فطريات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1300",
+  "en": "pharmacist",
+  "ar_eg": "صيدلي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1302",
+  "en": "inner ear",
+  "ar_eg": "الأذن الداخلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1303",
+  "en": "vaginal culture",
+  "ar_eg": "مسحة مهبلية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1304",
+  "en": "vial",
+  "ar_eg": "أمبولة / فيال",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1305",
+  "en": "finger stick",
+  "ar_eg": "وخز في الصباع",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1306",
+  "en": "Tdap booster",
+  "ar_eg": "جرعة تنشيطية تيتانوس ودفتيريا وسعال ديكي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1307",
+  "en": "intervention",
+  "ar_eg": "تدخل علاجي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1308",
+  "en": "dry needling",
+  "ar_eg": "الإبر الجافة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1309",
+  "en": "capsule endoscopy",
+  "ar_eg": "منظار الكبسولة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1312",
+  "en": "emergently",
+  "ar_eg": "بشكل طارئ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1313",
+  "en": "care plan",
+  "ar_eg": "خطة الرعاية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1315",
+  "en": "Meniere's disease",
+  "ar_eg": "مرض مينيير (دوخة وطنين)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1317",
+  "en": "special braces",
+  "ar_eg": "دعامات خاصة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1318",
+  "en": "saline flush",
+  "ar_eg": "غسيل بمحلول ملح",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1319",
+  "en": "visiting nurse (VNA)",
+  "ar_eg": "ممرضة بتزور البيت",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1321",
+  "en": "tibia",
+  "ar_eg": "عضمة القصبة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1322",
+  "en": "robotic laparoscopic surgery",
+  "ar_eg": "عملية بالمنظار بالروبوت",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1323",
+  "en": "staining in stool",
+  "ar_eg": "أثر دم في البراز",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1324",
+  "en": "shoulder blades",
+  "ar_eg": "لوح الكتف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1325",
+  "en": "did you eat anything bad?",
+  "ar_eg": "أكلت حاجة مش كويسة؟",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1326",
+  "en": "bloodborne",
+  "ar_eg": "بينتقل عن طريق الدم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1330",
+  "en": "latex allergy",
+  "ar_eg": "حساسية من اللاتكس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1331",
+  "en": "dietitian",
+  "ar_eg": "أخصائي تغذية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1332",
+  "en": "heel",
+  "ar_eg": "كعب الرجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1334",
+  "en": "flatulence / gas",
+  "ar_eg": "غازات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1338",
+  "en": "prosthetic casting",
+  "ar_eg": "أخد مقاس للطرف الصناعي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1339",
+  "en": "multiple endocrine neoplasia (MEN)",
+  "ar_eg": "أورام الغدد الصماء المتعددة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1340",
+  "en": "freckles",
+  "ar_eg": "نمش",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1344",
+  "en": "pregabalin (Lyrica)",
+  "ar_eg": "بريجابالين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1345",
+  "en": "cool-mist humidifier",
+  "ar_eg": "جهاز ترطيب بخار بارد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1347",
+  "en": "alignment",
+  "ar_eg": "استقامة / محاذاة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1348",
+  "en": "pharynx",
+  "ar_eg": "البلعوم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1349",
+  "en": "gurgling",
+  "ar_eg": "كركرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1350",
+  "en": "lactation",
+  "ar_eg": "الرضاعة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1351",
+  "en": "numbing drops",
+  "ar_eg": "قطرة مخدرة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1352",
+  "en": "metatarsal",
+  "ar_eg": "عضمة مشط الرجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1353",
+  "en": "disuse osteopenia (\"bone washed out\")",
+  "ar_eg": "العضم بقى ضعيف عشان مش بيشيل وزن",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1354",
+  "en": "musculoskeletal",
+  "ar_eg": "العضلات والعظام",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1355",
+  "en": "continence supplies / adult pull-ups",
+  "ar_eg": "مستلزمات السلس / حفاضات كبار",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1358",
+  "en": "respiratory therapy",
+  "ar_eg": "علاج تنفسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1363",
+  "en": "paradoxical vocal fold motion (PVFM)",
+  "ar_eg": "حركة عكسية للأحبال الصوتية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI heard \"paradocial local fold\""
+ },
+ {
+  "id": "t1365",
+  "en": "purées",
+  "ar_eg": "أكل مهروس",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1366",
+  "en": "bulb syringe",
+  "ar_eg": "شفاطة مناخير للبيبي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1367",
+  "en": "salicylic acid",
+  "ar_eg": "حمض الساليسيليك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1373",
+  "en": "covering for Dr. X",
+  "ar_eg": "بغطي مكان الدكتور",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1374",
+  "en": "ED physician",
+  "ar_eg": "دكتور طوارئ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1375",
+  "en": "physical exam (PE)",
+  "ar_eg": "كشف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1376",
+  "en": "come down off your elbows",
+  "ar_eg": "انزل من على كوعك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1377",
+  "en": "toenails",
+  "ar_eg": "ضوافر الرجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1378",
+  "en": "orthopedic shoe",
+  "ar_eg": "جزمة طبية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1382",
+  "en": "IVC filter",
+  "ar_eg": "فلتر الوريد الأجوف",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1383",
+  "en": "hospital gown",
+  "ar_eg": "الجاون / الروب",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1384",
+  "en": "gurney",
+  "ar_eg": "ترولي / سرير بعجل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1385",
+  "en": "aneurysm clip",
+  "ar_eg": "مشبك تمدد الأوعية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1388",
+  "en": "colon cleanse",
+  "ar_eg": "غسيل قولون",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1390",
+  "en": "bitter taste",
+  "ar_eg": "طعم مر",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1394",
+  "en": "scalpel",
+  "ar_eg": "مشرط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1395",
+  "en": "residual dizziness",
+  "ar_eg": "دوخة متبقية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1396",
+  "en": "temperature regulation",
+  "ar_eg": "تنظيم حرارة الجسم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1397",
+  "en": "bulking agent (injection)",
+  "ar_eg": "حقن مادة مالئة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"حشو\""
+ },
+ {
+  "id": "t1398",
+  "en": "scar revision",
+  "ar_eg": "تجميل الندبة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"مراجعة ندبته\""
+ },
+ {
+  "id": "t1401",
+  "en": "pathological",
+  "ar_eg": "مرضي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1402",
+  "en": "retrograde ejaculation",
+  "ar_eg": "القذف العكسي",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1403",
+  "en": "once your medication is hung",
+  "ar_eg": "أول ما نعلق المحلول",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1404",
+  "en": "iron overload / chelation therapy",
+  "ar_eg": "زيادة الحديد / علاج طرد الحديد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1406",
+  "en": "gum line",
+  "ar_eg": "خط اللثة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1410",
+  "en": "calcium channel blocker cream",
+  "ar_eg": "كريم ديلتيازيم للشرخ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1411",
+  "en": "consultation",
+  "ar_eg": "استشارة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1412",
+  "en": "embryo",
+  "ar_eg": "جنين",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1413",
+  "en": "FibroScan",
+  "ar_eg": "فايبرو سكان على الكبد",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1415",
+  "en": "sour taste in the mouth",
+  "ar_eg": "طعم حمضان في بقك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1416",
+  "en": "turn your wrist over",
+  "ar_eg": "اقلب رسغك",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1417",
+  "en": "cluster feeding",
+  "ar_eg": "رضاعة متقاربة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1418",
+  "en": "areola",
+  "ar_eg": "الهالة",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1419",
+  "en": "brushing and flossing",
+  "ar_eg": "تفريش وخيط سنان",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1420",
+  "en": "exudate",
+  "ar_eg": "إفرازات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1421",
+  "en": "uvula",
+  "ar_eg": "اللهاة (لسان الزور)",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1422",
+  "en": "opacities",
+  "ar_eg": "عتامات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1424",
+  "en": "decolonization (MRSA)",
+  "ar_eg": "تطهير الجسم من البكتيريا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"تطهير القولون\" (colon), wrong"
+ },
+ {
+  "id": "t1425",
+  "en": "bed bugs or lice",
+  "ar_eg": "بق أو قمل",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1426",
+  "en": "isotope / tracer",
+  "ar_eg": "مادة مشعة للتصوير",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1427",
+  "en": "Lexiscan (chemical stress test)",
+  "ar_eg": "اختبار مجهود بالدوا",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1428",
+  "en": "genetic counselor",
+  "ar_eg": "أخصائي استشارات وراثية",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1429",
+  "en": "deafness",
+  "ar_eg": "طرش / صمم",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1430",
+  "en": "remove the leads",
+  "ar_eg": "نشيل اللزقات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1431",
+  "en": "TED hose",
+  "ar_eg": "شرابات ضغط",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1432",
+  "en": "white coat syndrome",
+  "ar_eg": "ضغطك بيعلى عند الدكتور",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1433",
+  "en": "epididymis",
+  "ar_eg": "البربخ",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1434",
+  "en": "phacoemulsification",
+  "ar_eg": "تفتيت المية البيضا بالموجات",
+  "domains": [
+   "med"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

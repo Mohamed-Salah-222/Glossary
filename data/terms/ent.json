@@ -1,0 +1,295 @@
+[
+ {
+  "id": "t0345",
+  "en": "earache",
+  "ar_eg": "وجع في الودن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0346",
+  "en": "ringing in the ears (tinnitus)",
+  "ar_eg": "طنين في الودن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0347",
+  "en": "hearing loss",
+  "ar_eg": "ضعف سمع",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0348",
+  "en": "hearing aid",
+  "ar_eg": "سماعة أذن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0349",
+  "en": "earwax buildup",
+  "ar_eg": "شمع متجمع في الودن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0350",
+  "en": "eardrum",
+  "ar_eg": "طبلة الودن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0351",
+  "en": "ear tubes",
+  "ar_eg": "أنابيب في الودن",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0352",
+  "en": "vertigo / the room is spinning",
+  "ar_eg": "دوخة / الدنيا بتلف بيا",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0353",
+  "en": "sinus infection (sinusitis)",
+  "ar_eg": "التهاب الجيوب الأنفية",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0354",
+  "en": "nasal congestion",
+  "ar_eg": "انسداد في الأنف",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0355",
+  "en": "runny nose",
+  "ar_eg": "رشح",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0356",
+  "en": "postnasal drip",
+  "ar_eg": "إفرازات نازلة من ورا الأنف على الزور",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0357",
+  "en": "deviated septum",
+  "ar_eg": "انحراف في الحاجز الأنفي",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0358",
+  "en": "nosebleed",
+  "ar_eg": "رعاف / نزيف من الأنف",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0359",
+  "en": "nasal polyps",
+  "ar_eg": "لحمية في الأنف",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0360",
+  "en": "adenoids",
+  "ar_eg": "اللحمية",
+  "domains": [
+   "ent",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0361",
+  "en": "tonsils",
+  "ar_eg": "اللوز",
+  "domains": [
+   "ent",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0362",
+  "en": "tonsillitis",
+  "ar_eg": "التهاب اللوز",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0363",
+  "en": "tonsillectomy",
+  "ar_eg": "استئصال اللوز",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0364",
+  "en": "hoarseness",
+  "ar_eg": "بحة في الصوت",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0365",
+  "en": "vocal cords",
+  "ar_eg": "الأحبال الصوتية",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0366",
+  "en": "trouble swallowing",
+  "ar_eg": "صعوبة في البلع",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0367",
+  "en": "lump in the neck",
+  "ar_eg": "ورم في الرقبة",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0368",
+  "en": "swollen lymph nodes",
+  "ar_eg": "غدد ليمفاوية متضخمة",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0369",
+  "en": "snoring",
+  "ar_eg": "شخير",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0370",
+  "en": "acid reflux",
+  "ar_eg": "ارتجاع",
+  "domains": [
+   "ent",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0371",
+  "en": "nasal spray",
+  "ar_eg": "بخاخ أنف",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0372",
+  "en": "allergy shots",
+  "ar_eg": "حقن الحساسية",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0373",
+  "en": "hearing test (audiogram)",
+  "ar_eg": "اختبار سمع",
+  "domains": [
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

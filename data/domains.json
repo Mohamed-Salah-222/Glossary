@@ -1,130 +1,162 @@
 [
  {
   "id": "rr",
-  "label": "Insurance: rights & responsibilities"
+  "label": "Insurance: rights & responsibilities",
+  "group": "Insurance & benefits"
  },
  {
   "id": "ins",
-  "label": "Insurance & billing"
- },
- {
-  "id": "dental",
-  "label": "Dental"
- },
- {
-  "id": "cardio",
-  "label": "Cardiology"
- },
- {
-  "id": "pcp",
-  "label": "Primary care"
- },
- {
-  "id": "ob",
-  "label": "OB/GYN"
- },
- {
-  "id": "peds",
-  "label": "Pediatrics"
- },
- {
-  "id": "psych",
-  "label": "Mental health"
- },
- {
-  "id": "legal",
-  "label": "Legal"
- },
- {
-  "id": "im",
-  "label": "Internal medicine"
- },
- {
-  "id": "uro",
-  "label": "Urology & kidney"
- },
- {
-  "id": "eye",
-  "label": "Eye (ophthalmology)"
- },
- {
-  "id": "ent",
-  "label": "ENT (ear, nose, throat)"
- },
- {
-  "id": "pt",
-  "label": "Physical therapy"
- },
- {
-  "id": "ortho",
-  "label": "Orthopedics"
- },
- {
-  "id": "neuro",
-  "label": "Neurology"
- },
- {
-  "id": "gi",
-  "label": "GI (stomach & digestion)"
- },
- {
-  "id": "pulm",
-  "label": "Lungs & breathing"
- },
- {
-  "id": "endo",
-  "label": "Endocrinology & diabetes"
- },
- {
-  "id": "derm",
-  "label": "Dermatology (skin)"
- },
- {
-  "id": "onc",
-  "label": "Oncology (cancer)"
- },
- {
-  "id": "surg",
-  "label": "Surgery & pre-op"
- },
- {
-  "id": "anes",
-  "label": "Anesthesia"
- },
- {
-  "id": "er",
-  "label": "ER & 911"
- },
- {
-  "id": "pharm",
-  "label": "Pharmacy & medications"
- },
- {
-  "id": "wic",
-  "label": "WIC"
- },
- {
-  "id": "snap",
-  "label": "SNAP & public benefits"
- },
- {
-  "id": "bank",
-  "label": "Banking & bills"
+  "label": "Insurance & billing",
+  "group": "Insurance & benefits"
  },
  {
   "id": "claims",
-  "label": "Claims (workers' comp, auto)"
+  "label": "Claims (workers' comp, auto)",
+  "group": "Insurance & benefits"
+ },
+ {
+  "id": "snap",
+  "label": "SNAP & public benefits",
+  "group": "Insurance & benefits"
+ },
+ {
+  "id": "wic",
+  "label": "WIC",
+  "group": "Insurance & benefits"
+ },
+ {
+  "id": "bank",
+  "label": "Banking & bills",
+  "group": "Insurance & benefits"
  },
  {
   "id": "social",
-  "label": "Social services & admin"
+  "label": "Social services & admin",
+  "group": "Insurance & benefits"
+ },
+ {
+  "id": "legal",
+  "label": "Legal",
+  "group": "Insurance & benefits"
+ },
+ {
+  "id": "pcp",
+  "label": "Primary care",
+  "group": "Medical"
+ },
+ {
+  "id": "im",
+  "label": "Internal medicine",
+  "group": "Medical"
+ },
+ {
+  "id": "anes",
+  "label": "Anesthesia",
+  "group": "Medical"
+ },
+ {
+  "id": "cardio",
+  "label": "Cardiology",
+  "group": "Medical"
+ },
+ {
+  "id": "dental",
+  "label": "Dental",
+  "group": "Medical"
+ },
+ {
+  "id": "derm",
+  "label": "Dermatology (skin)",
+  "group": "Medical"
+ },
+ {
+  "id": "endo",
+  "label": "Endocrinology & diabetes",
+  "group": "Medical"
+ },
+ {
+  "id": "ent",
+  "label": "ENT (ear, nose, throat)",
+  "group": "Medical"
+ },
+ {
+  "id": "er",
+  "label": "ER & 911",
+  "group": "Medical"
+ },
+ {
+  "id": "eye",
+  "label": "Eye (ophthalmology)",
+  "group": "Medical"
+ },
+ {
+  "id": "gi",
+  "label": "GI (stomach & digestion)",
+  "group": "Medical"
+ },
+ {
+  "id": "neuro",
+  "label": "Neurology",
+  "group": "Medical"
+ },
+ {
+  "id": "ob",
+  "label": "OB/GYN",
+  "group": "Medical"
+ },
+ {
+  "id": "onc",
+  "label": "Oncology (cancer)",
+  "group": "Medical"
+ },
+ {
+  "id": "ortho",
+  "label": "Orthopedics",
+  "group": "Medical"
+ },
+ {
+  "id": "peds",
+  "label": "Pediatrics",
+  "group": "Medical"
+ },
+ {
+  "id": "pharm",
+  "label": "Pharmacy & medications",
+  "group": "Medical"
+ },
+ {
+  "id": "pt",
+  "label": "Physical therapy",
+  "group": "Medical"
+ },
+ {
+  "id": "psych",
+  "label": "Mental health",
+  "group": "Medical"
+ },
+ {
+  "id": "pulm",
+  "label": "Lungs & breathing",
+  "group": "Medical"
+ },
+ {
+  "id": "surg",
+  "label": "Surgery & pre-op",
+  "group": "Medical"
+ },
+ {
+  "id": "uro",
+  "label": "Urology & kidney",
+  "group": "Medical"
  },
  {
   "id": "med",
-  "label": "Medical (general)"
+  "label": "Medical (general)",
+  "group": "Medical"
  },
  {
   "id": "general",
-  "label": "Everyday phrases & idioms"
+  "label": "Everyday phrases & idioms",
+  "group": "Other"
  }
 ]

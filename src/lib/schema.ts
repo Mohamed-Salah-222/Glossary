@@ -1,73 +1,74 @@
 import { z } from 'zod';
 
+/** A string with at least one non-whitespace character. Never trims or alters the text. */
+const text = z.string().regex(/\S/, 'must not be empty');
+const id = z.string().regex(/^[A-Za-z0-9][A-Za-z0-9_-]*$/, 'invalid id');
+
+export const DOMAIN_GROUPS = ['Insurance & benefits', 'Medical', 'Other'] as const;
+export const DomainGroupSchema = z.enum(DOMAIN_GROUPS);
+
 export const DomainSchema = z.strictObject({
-  id: z.string().min(1),
-  label: z.string().min(1),
+  id,
+  label: text,
+  group: DomainGroupSchema,
 });
+
+export const TERM_SOURCES = ['bank', 'curated', 'user'] as const;
 
 export const TermSchema = z.strictObject({
-  id: z.string().regex(/^t\d+$/),
-  en: z.string().min(1),
-  ar_eg: z.string().min(1),
-  domains: z.array(z.string().min(1)).min(1),
-  source: z.string().min(1),
+  id,
+  en: text,
+  ar_eg: text,
+  ar_msa: text.optional(),
+  domains: z.array(id).min(1),
+  section: text.optional(),
+  note: text.optional(),
+  related: z.array(id).optional(),
+  source: z.enum(TERM_SOURCES),
   reviewed: z.boolean(),
-  section: z.string().min(1).optional(),
-  note: z.string().min(1).optional(),
 });
 
+export const ScriptLineSchema = z.strictObject({
+  id,
+  en: text,
+  ar_eg: text,
+  ar_msa: text.optional(),
+});
+
+export const ScriptChunkSchema = z.strictObject({
+  id,
+  domain: id,
+  title: text,
+  lines: z.array(ScriptLineSchema).min(1),
+});
+
+export const ClusterSchema = z.strictObject({
+  id,
+  label: text,
+  terms: z.array(id),
+  groups: z.record(text, z.array(id)).optional(),
+});
+
+export const DIALECTS = ['eg', 'sd', 'lv', 'iq', 'gulf', 'ye', 'ly', 'tn', 'dz', 'ma'] as const;
+
+export const DialectEntrySchema = z.strictObject({
+  id,
+  dialect: z.enum(DIALECTS),
+  word: text,
+  translit: text.optional(),
+  meaning_en: text,
+  meaning_eg: text.optional(),
+  meaning_msa: text.optional(),
+  false_friend: z.boolean().optional(),
+  source: text,
+  verified: z.boolean(),
+});
+
+export type DomainGroup = z.infer<typeof DomainGroupSchema>;
 export type Domain = z.infer<typeof DomainSchema>;
 export type Term = z.infer<typeof TermSchema>;
-
-export interface Glossary {
-  domains: Domain[];
-  terms: Term[];
-}
-
-/**
- * Parses raw JSON for domains and terms and checks cross-references:
- * unique ids and every term domain must exist in domains.
- * Throws a ZodError describing every problem found.
- */
-export function parseGlossary(rawDomains: unknown, rawTerms: unknown): Glossary {
-  return z
-    .object({
-      domains: z.array(DomainSchema),
-      terms: z.array(TermSchema),
-    })
-    .superRefine(({ domains, terms }, ctx) => {
-      const domainIds = new Set<string>();
-      domains.forEach((d, i) => {
-        if (domainIds.has(d.id)) {
-          ctx.addIssue({
-            code: 'custom',
-            path: ['domains', i, 'id'],
-            message: `Duplicate domain id "${d.id}"`,
-          });
-        }
-        domainIds.add(d.id);
-      });
-
-      const termIds = new Set<string>();
-      terms.forEach((t, i) => {
-        if (termIds.has(t.id)) {
-          ctx.addIssue({
-            code: 'custom',
-            path: ['terms', i, 'id'],
-            message: `Duplicate term id "${t.id}"`,
-          });
-        }
-        termIds.add(t.id);
-        t.domains.forEach((d, j) => {
-          if (!domainIds.has(d)) {
-            ctx.addIssue({
-              code: 'custom',
-              path: ['terms', i, 'domains', j],
-              message: `Term "${t.id}" references unknown domain "${d}"`,
-            });
-          }
-        });
-      });
-    })
-    .parse({ domains: rawDomains, terms: rawTerms });
-}
+export type ScriptLine = z.infer<typeof ScriptLineSchema>;
+export type ScriptChunk = z.infer<typeof ScriptChunkSchema>;
+export type Cluster = z.infer<typeof ClusterSchema>;
+export type Dialect = (typeof DIALECTS)[number];
+export type DialectEntry = z.infer<typeof DialectEntrySchema>;

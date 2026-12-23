@@ -1,0 +1,285 @@
+[
+ {
+  "id": "t0216",
+  "en": "anxiety",
+  "ar_eg": "قلق",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0217",
+  "en": "depression",
+  "ar_eg": "اكتئاب",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0218",
+  "en": "panic attack",
+  "ar_eg": "نوبة هلع",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0219",
+  "en": "thoughts of suicide",
+  "ar_eg": "أفكار انتحار",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0220",
+  "en": "self-harm",
+  "ar_eg": "إيذاء النفس",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0221",
+  "en": "therapist",
+  "ar_eg": "معالج نفسي",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0222",
+  "en": "psychiatrist",
+  "ar_eg": "دكتور نفسي",
+  "domains": [
+   "psych",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0223",
+  "en": "counseling",
+  "ar_eg": "جلسات دعم نفسي",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0224",
+  "en": "PTSD",
+  "ar_eg": "اضطراب ما بعد الصدمة",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0225",
+  "en": "insomnia",
+  "ar_eg": "أرق",
+  "domains": [
+   "psych",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0226",
+  "en": "mood swings",
+  "ar_eg": "تقلبات مزاجية",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0227",
+  "en": "hallucinations",
+  "ar_eg": "هلاوس",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0228",
+  "en": "coping skills",
+  "ar_eg": "طرق التعامل مع الضغط",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0229",
+  "en": "safety plan",
+  "ar_eg": "خطة أمان",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0230",
+  "en": "crisis line",
+  "ar_eg": "خط الأزمات",
+  "domains": [
+   "psych"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0806",
+  "en": "intrusive thoughts",
+  "ar_eg": "أفكار اقتحامية / وسواسية",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0847",
+  "en": "overwhelmed",
+  "ar_eg": "مضغوط ومش قادر يستحمل",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"بيتغلب عليه\""
+ },
+ {
+  "id": "t0863",
+  "en": "detached from yourself (depersonalization)",
+  "ar_eg": "حاسس إنك منفصل عن نفسك",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0875",
+  "en": "dysregulation (emotional)",
+  "ar_eg": "عدم القدرة على التحكم في المشاعر",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0906",
+  "en": "trauma",
+  "ar_eg": "صدمة نفسية / إصابة",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0991",
+  "en": "agitated",
+  "ar_eg": "متوتر / هايج",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1102",
+  "en": "spaced out",
+  "ar_eg": "سرحان / مش مركز",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1219",
+  "en": "ground yourself in the present moment",
+  "ar_eg": "رجّع نفسك للحظة اللي إنت فيها",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1246",
+  "en": "fight or flight",
+  "ar_eg": "استجابة الكر والفر",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1247",
+  "en": "amygdala",
+  "ar_eg": "اللوزة الدماغية",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1253",
+  "en": "grouchy / irritable",
+  "ar_eg": "متعصب ومضايق",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1278",
+  "en": "attention span",
+  "ar_eg": "مدة التركيز",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1327",
+  "en": "throws tantrums",
+  "ar_eg": "بيعمل نوبات عصبية / بيزن",
+  "domains": [
+   "psych"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

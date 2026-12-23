@@ -1,0 +1,262 @@
+[
+ {
+  "id": "t0617",
+  "en": "what is the address of the emergency?",
+  "ar_eg": "إيه عنوان الحالة الطارئة؟",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0618",
+  "en": "is the person breathing?",
+  "ar_eg": "الشخص بيتنفس؟",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0619",
+  "en": "is the person conscious / awake?",
+  "ar_eg": "هو فايق / واعي؟",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0620",
+  "en": "stay on the line",
+  "ar_eg": "خليك معايا على الخط",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0621",
+  "en": "help is on the way",
+  "ar_eg": "الإسعاف في الطريق",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0622",
+  "en": "ambulance",
+  "ar_eg": "إسعاف",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0623",
+  "en": "paramedics",
+  "ar_eg": "المسعفين",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0624",
+  "en": "unlock the front door",
+  "ar_eg": "افتح باب الشقة",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0625",
+  "en": "CPR",
+  "ar_eg": "إنعاش قلبي رئوي",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0626",
+  "en": "push hard and fast in the center of the chest",
+  "ar_eg": "اضغط جامد وبسرعة في نص الصدر",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0627",
+  "en": "put the phone on speaker",
+  "ar_eg": "شغل السبيكر",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0628",
+  "en": "choking",
+  "ar_eg": "بيتخنق / حاجة واقفة في زوره",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0629",
+  "en": "unresponsive",
+  "ar_eg": "مش بيرد / مش بيستجيب",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0630",
+  "en": "bleeding heavily",
+  "ar_eg": "بينزف جامد",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0631",
+  "en": "apply pressure to the wound",
+  "ar_eg": "اضغط على الجرح",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0632",
+  "en": "overdose",
+  "ar_eg": "جرعة زيادة",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0633",
+  "en": "poison control",
+  "ar_eg": "مركز السموم",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0634",
+  "en": "car accident",
+  "ar_eg": "حادثة عربية",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0635",
+  "en": "fell and hit his head",
+  "ar_eg": "وقع واتخبط في راسه",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0636",
+  "en": "allergic reaction / throat swelling",
+  "ar_eg": "حساسية / الزور بيتقفل",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0637",
+  "en": "EpiPen",
+  "ar_eg": "حقنة الحساسية (إيبي بن)",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0638",
+  "en": "triage",
+  "ar_eg": "الفرز (حسب الخطورة)",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0639",
+  "en": "waiting room",
+  "ar_eg": "أوضة الانتظار",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0640",
+  "en": "admitted to the hospital",
+  "ar_eg": "اتحجز في المستشفى",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0641",
+  "en": "discharged",
+  "ar_eg": "خرج من المستشفى",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0642",
+  "en": "discharge instructions",
+  "ar_eg": "تعليمات الخروج",
+  "domains": [
+   "er"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

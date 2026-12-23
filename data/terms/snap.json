@@ -1,0 +1,212 @@
+[
+ {
+  "id": "t0683",
+  "en": "SNAP / food stamps",
+  "ar_eg": "كوبونات الأكل (سناب)",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0684",
+  "en": "EBT card",
+  "ar_eg": "كارت الـ EBT",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0685",
+  "en": "cash assistance (TANF)",
+  "ar_eg": "مساعدة نقدية",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0686",
+  "en": "Medicaid application",
+  "ar_eg": "طلب ميديك إيد",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0687",
+  "en": "interview",
+  "ar_eg": "مقابلة",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0688",
+  "en": "verification documents",
+  "ar_eg": "الأوراق المطلوبة للإثبات",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0689",
+  "en": "household income",
+  "ar_eg": "دخل الأسرة",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0690",
+  "en": "household members",
+  "ar_eg": "أفراد الأسرة",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0691",
+  "en": "gross / net income",
+  "ar_eg": "الدخل الإجمالي / الصافي",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0692",
+  "en": "rent and utility costs",
+  "ar_eg": "الإيجار وفواتير المرافق",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0693",
+  "en": "child support",
+  "ar_eg": "نفقة الأطفال",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0694",
+  "en": "work requirements",
+  "ar_eg": "شروط العمل",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0695",
+  "en": "renewal / recertification",
+  "ar_eg": "تجديد",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0696",
+  "en": "your case was closed",
+  "ar_eg": "ملفك اتقفل",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0697",
+  "en": "your benefits were reduced",
+  "ar_eg": "المزايا قلت",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0698",
+  "en": "overpayment",
+  "ar_eg": "مبلغ اتصرفلك زيادة ولازم يترجع",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0699",
+  "en": "notice of eligibility",
+  "ar_eg": "خطاب الاستحقاق",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0700",
+  "en": "caseworker",
+  "ar_eg": "أخصائي الحالة",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0701",
+  "en": "you have the right to a fair hearing",
+  "ar_eg": "من حقك تطلب جلسة استماع",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0702",
+  "en": "lost or stolen card",
+  "ar_eg": "الكارت ضاع أو اتسرق",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0703",
+  "en": "PIN",
+  "ar_eg": "الرقم السري",
+  "domains": [
+   "snap"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

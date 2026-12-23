@@ -1,0 +1,236 @@
+[
+ {
+  "id": "t0448",
+  "en": "headache",
+  "ar_eg": "صداع",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0449",
+  "en": "migraine",
+  "ar_eg": "صداع نصفي",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0450",
+  "en": "seizure",
+  "ar_eg": "تشنج / نوبة صرع",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0451",
+  "en": "epilepsy",
+  "ar_eg": "صرع",
+  "domains": [
+   "neuro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0452",
+  "en": "stroke",
+  "ar_eg": "جلطة في المخ",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0453",
+  "en": "mini-stroke (TIA)",
+  "ar_eg": "جلطة صغيرة عابرة",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0454",
+  "en": "numbness and tingling",
+  "ar_eg": "تنميل",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0455",
+  "en": "weakness on one side",
+  "ar_eg": "ضعف في ناحية واحدة",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0456",
+  "en": "facial drooping",
+  "ar_eg": "وش مايل / بوق مايل",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0457",
+  "en": "slurred speech",
+  "ar_eg": "كلام تقيل / مش واضح",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0458",
+  "en": "memory loss",
+  "ar_eg": "نسيان / ضعف ذاكرة",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0459",
+  "en": "dementia",
+  "ar_eg": "خرف",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0460",
+  "en": "Alzheimer's",
+  "ar_eg": "زهايمر",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0461",
+  "en": "Parkinson's",
+  "ar_eg": "باركنسون (الشلل الرعاش)",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0462",
+  "en": "tremor",
+  "ar_eg": "رعشة",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0463",
+  "en": "multiple sclerosis (MS)",
+  "ar_eg": "التصلب المتعدد",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0464",
+  "en": "neuropathy",
+  "ar_eg": "التهاب أعصاب طرفية",
+  "domains": [
+   "neuro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0465",
+  "en": "concussion",
+  "ar_eg": "ارتجاج في المخ",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0466",
+  "en": "EEG",
+  "ar_eg": "رسم مخ",
+  "domains": [
+   "neuro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0467",
+  "en": "nerve conduction study (EMG)",
+  "ar_eg": "رسم أعصاب",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0468",
+  "en": "CT scan",
+  "ar_eg": "أشعة مقطعية",
+  "domains": [
+   "neuro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0469",
+  "en": "lumbar puncture / spinal tap",
+  "ar_eg": "بزل قطني / سحب مية من الضهر",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0470",
+  "en": "loss of consciousness",
+  "ar_eg": "فقدان وعي",
+  "domains": [
+   "neuro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

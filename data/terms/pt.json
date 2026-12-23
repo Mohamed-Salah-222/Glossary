@@ -1,0 +1,625 @@
+[
+ {
+  "id": "t0374",
+  "en": "range of motion",
+  "ar_eg": "مدى الحركة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0375",
+  "en": "stretching",
+  "ar_eg": "إطالة / تمارين فرد",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0376",
+  "en": "strengthening exercises",
+  "ar_eg": "تمارين تقوية",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0377",
+  "en": "home exercise program",
+  "ar_eg": "تمارين تعملها في البيت",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0378",
+  "en": "repetitions (reps)",
+  "ar_eg": "عدد المرات",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0379",
+  "en": "sets",
+  "ar_eg": "مجموعات",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0380",
+  "en": "three sets of ten",
+  "ar_eg": "تلات مجموعات كل واحدة عشر مرات",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0381",
+  "en": "hold for 30 seconds",
+  "ar_eg": "اثبت ٣٠ ثانية",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0382",
+  "en": "on a scale of 0 to 10, how bad is the pain?",
+  "ar_eg": "من صفر لعشرة، الألم قد إيه؟",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0383",
+  "en": "stiffness",
+  "ar_eg": "تيبس / خشونة في الحركة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0384",
+  "en": "flexibility",
+  "ar_eg": "مرونة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0385",
+  "en": "balance",
+  "ar_eg": "توازن",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0386",
+  "en": "gait",
+  "ar_eg": "طريقة المشي",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0387",
+  "en": "weight-bearing",
+  "ar_eg": "تحميل وزن على الرجل",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0388",
+  "en": "non-weight-bearing",
+  "ar_eg": "متحطش وزن على الرجل",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0389",
+  "en": "walker",
+  "ar_eg": "مشاية",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0390",
+  "en": "cane",
+  "ar_eg": "عكاز",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0391",
+  "en": "crutches",
+  "ar_eg": "عكازات",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0392",
+  "en": "brace",
+  "ar_eg": "دعامة / رباط",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0393",
+  "en": "sling",
+  "ar_eg": "حمالة دراع",
+  "domains": [
+   "pt",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0394",
+  "en": "ice pack / heat pack",
+  "ar_eg": "كمادة تلج / كمادة سخنة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0395",
+  "en": "ultrasound therapy",
+  "ar_eg": "علاج بالموجات فوق الصوتية",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0396",
+  "en": "electrical stimulation (TENS)",
+  "ar_eg": "جلسات كهربا",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0397",
+  "en": "massage / manual therapy",
+  "ar_eg": "تدليك / علاج يدوي",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0398",
+  "en": "posture",
+  "ar_eg": "وضعية الجسم / القعدة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0399",
+  "en": "lower back pain",
+  "ar_eg": "ألم أسفل الضهر",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0400",
+  "en": "herniated disc",
+  "ar_eg": "انزلاق غضروفي",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0401",
+  "en": "sciatica",
+  "ar_eg": "عرق النسا",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0402",
+  "en": "pinched nerve",
+  "ar_eg": "عصب محشور / مضغوط",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0403",
+  "en": "rotator cuff",
+  "ar_eg": "أوتار الكتف",
+  "domains": [
+   "pt",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0404",
+  "en": "frozen shoulder",
+  "ar_eg": "تجمد الكتف",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0405",
+  "en": "tendonitis",
+  "ar_eg": "التهاب الأوتار",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0406",
+  "en": "sprain",
+  "ar_eg": "التواء / ملخ",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0407",
+  "en": "strain",
+  "ar_eg": "شد عضلي",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0408",
+  "en": "ACL tear",
+  "ar_eg": "قطع في الرباط الصليبي",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0409",
+  "en": "knee replacement",
+  "ar_eg": "تغيير مفصل الركبة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0410",
+  "en": "hip replacement",
+  "ar_eg": "تغيير مفصل الحوض",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0411",
+  "en": "after surgery rehab",
+  "ar_eg": "علاج طبيعي بعد العملية",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0412",
+  "en": "lie on your back",
+  "ar_eg": "نام على ضهرك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0413",
+  "en": "lie on your stomach",
+  "ar_eg": "نام على بطنك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0414",
+  "en": "lie on your side",
+  "ar_eg": "نام على جنبك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0415",
+  "en": "bend your knee",
+  "ar_eg": "اثني ركبتك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0416",
+  "en": "straighten your leg",
+  "ar_eg": "افرد رجلك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0417",
+  "en": "lift your arm over your head",
+  "ar_eg": "ارفع دراعك فوق راسك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0418",
+  "en": "squeeze your shoulder blades together",
+  "ar_eg": "ضم لوحين الكتف على بعض",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0419",
+  "en": "tighten your stomach muscles",
+  "ar_eg": "شد عضلات بطنك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0420",
+  "en": "point your toes / flex your foot",
+  "ar_eg": "افرد صوابعك لقدام / اسحب رجلك لفوق",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0421",
+  "en": "does it hurt when I press here?",
+  "ar_eg": "بيوجعك لما أدوس هنا؟",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0422",
+  "en": "let me know if it's too much",
+  "ar_eg": "قولي لو كتير عليك",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0423",
+  "en": "you might feel sore tomorrow",
+  "ar_eg": "ممكن تحس بتكسير بكرة",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0424",
+  "en": "plan of care",
+  "ar_eg": "خطة العلاج",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0425",
+  "en": "number of visits approved",
+  "ar_eg": "عدد الجلسات اللي التأمين وافق عليها",
+  "domains": [
+   "pt"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t1210",
+  "en": "round your back",
+  "ar_eg": "قوّس ضهرك",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: not \"دوّر\""
+ },
+ {
+  "id": "t1211",
+  "en": "slow and controlled",
+  "ar_eg": "بالراحة وبتحكم",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1212",
+  "en": "child's pose",
+  "ar_eg": "وضعية الطفل",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1213",
+  "en": "rock back and forth",
+  "ar_eg": "اتمرجح لقدام ولورا",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1214",
+  "en": "let pain be your guide",
+  "ar_eg": "خلّي الألم هو اللي يحددلك",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1215",
+  "en": "stretch",
+  "ar_eg": "إطالة",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1217",
+  "en": "brace your core",
+  "ar_eg": "شد عضلات بطنك",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1275",
+  "en": "chin tuck",
+  "ar_eg": "دخّل دقنك لجوا",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1310",
+  "en": "scar massage",
+  "ar_eg": "تدليك الندبة",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1336",
+  "en": "recumbent bike",
+  "ar_eg": "عجلة بمسند ضهر",
+  "domains": [
+   "pt"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

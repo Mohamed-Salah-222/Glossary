@@ -1,0 +1,334 @@
+[
+ {
+  "id": "t0253",
+  "en": "hypertension",
+  "ar_eg": "ضغط عالي",
+  "domains": [
+   "im",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0254",
+  "en": "high cholesterol",
+  "ar_eg": "كوليسترول عالي",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0255",
+  "en": "type 2 diabetes",
+  "ar_eg": "سكر النوع التاني",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0256",
+  "en": "insulin resistance",
+  "ar_eg": "مقاومة الإنسولين",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0257",
+  "en": "chronic kidney disease",
+  "ar_eg": "مرض مزمن في الكلى",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0258",
+  "en": "fatty liver",
+  "ar_eg": "دهون على الكبد",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0259",
+  "en": "anemia",
+  "ar_eg": "أنيميا / فقر دم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0260",
+  "en": "vitamin D deficiency",
+  "ar_eg": "نقص فيتامين د",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0261",
+  "en": "B12 deficiency",
+  "ar_eg": "نقص فيتامين ب١٢",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0262",
+  "en": "iron deficiency",
+  "ar_eg": "نقص الحديد",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0263",
+  "en": "fatigue",
+  "ar_eg": "إرهاق / تعب عام",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0264",
+  "en": "unintentional weight loss",
+  "ar_eg": "نزول في الوزن من غير سبب",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0265",
+  "en": "night sweats",
+  "ar_eg": "عرق بالليل",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0266",
+  "en": "chills",
+  "ar_eg": "رعشة برد",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0267",
+  "en": "gout",
+  "ar_eg": "نقرس",
+  "domains": [
+   "im",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0268",
+  "en": "COPD",
+  "ar_eg": "انسداد رئوي مزمن",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0269",
+  "en": "sleep apnea",
+  "ar_eg": "انقطاع النفس أثناء النوم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0270",
+  "en": "CPAP machine",
+  "ar_eg": "جهاز سي باب للنوم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0271",
+  "en": "complete blood count (CBC)",
+  "ar_eg": "صورة دم كاملة",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0272",
+  "en": "metabolic panel",
+  "ar_eg": "تحاليل وظائف الكلى والأملاح",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0273",
+  "en": "lipid panel",
+  "ar_eg": "تحليل دهون الدم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0274",
+  "en": "liver function tests",
+  "ar_eg": "وظائف كبد",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0275",
+  "en": "kidney function",
+  "ar_eg": "وظائف كلى",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0276",
+  "en": "electrolytes",
+  "ar_eg": "الأملاح في الدم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0277",
+  "en": "potassium is high / low",
+  "ar_eg": "البوتاسيوم عالي / واطي",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0278",
+  "en": "sodium",
+  "ar_eg": "الصوديوم",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0279",
+  "en": "dehydration",
+  "ar_eg": "جفاف",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0280",
+  "en": "medication reconciliation",
+  "ar_eg": "مراجعة كل الأدوية اللي بتاخدها",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0281",
+  "en": "chronic condition",
+  "ar_eg": "مرض مزمن",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0282",
+  "en": "lab results came back normal",
+  "ar_eg": "التحاليل طلعت سليمة",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0283",
+  "en": "we'll recheck it in three months",
+  "ar_eg": "هنعيد التحليل بعد تلات شهور",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0284",
+  "en": "lifestyle changes",
+  "ar_eg": "تغيير في نمط الحياة",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0285",
+  "en": "cut down on salt",
+  "ar_eg": "قلل الملح",
+  "domains": [
+   "im"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

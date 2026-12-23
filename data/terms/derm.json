@@ -1,0 +1,205 @@
+[
+ {
+  "id": "t0540",
+  "en": "itching",
+  "ar_eg": "حكة / هرش",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0541",
+  "en": "hives",
+  "ar_eg": "أرتيكاريا / حساسية جلد",
+  "domains": [
+   "derm",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0542",
+  "en": "eczema",
+  "ar_eg": "إكزيما",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0543",
+  "en": "psoriasis",
+  "ar_eg": "صدفية",
+  "domains": [
+   "derm",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0544",
+  "en": "acne",
+  "ar_eg": "حب شباب",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0545",
+  "en": "mole",
+  "ar_eg": "شامة / حسنة",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0546",
+  "en": "skin cancer",
+  "ar_eg": "سرطان جلد",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0547",
+  "en": "biopsy",
+  "ar_eg": "عينة",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0548",
+  "en": "cyst",
+  "ar_eg": "كيس دهني",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0549",
+  "en": "wart",
+  "ar_eg": "سنطة / تؤلولة",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0550",
+  "en": "fungal infection",
+  "ar_eg": "فطريات",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0551",
+  "en": "cellulitis",
+  "ar_eg": "التهاب خلوي في الجلد",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0552",
+  "en": "blister",
+  "ar_eg": "فقاعة / بثرة مية",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0553",
+  "en": "burn",
+  "ar_eg": "حرق",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0554",
+  "en": "scar",
+  "ar_eg": "ندبة / أثر جرح",
+  "domains": [
+   "derm",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0555",
+  "en": "dry, flaky skin",
+  "ar_eg": "جلد ناشف وبيقشر",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0556",
+  "en": "cream / ointment",
+  "ar_eg": "كريم / مرهم",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0557",
+  "en": "apply a thin layer twice a day",
+  "ar_eg": "ادهن طبقة خفيفة مرتين في اليوم",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0558",
+  "en": "sunscreen",
+  "ar_eg": "واقي شمس",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0559",
+  "en": "hair loss",
+  "ar_eg": "تساقط شعر",
+  "domains": [
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

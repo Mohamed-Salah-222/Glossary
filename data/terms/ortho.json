@@ -1,0 +1,225 @@
+[
+ {
+  "id": "t0426",
+  "en": "fracture / broken bone",
+  "ar_eg": "كسر",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0427",
+  "en": "hairline fracture",
+  "ar_eg": "شرخ",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0428",
+  "en": "cast",
+  "ar_eg": "جبس",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0429",
+  "en": "splint",
+  "ar_eg": "جبيرة",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0430",
+  "en": "dislocation",
+  "ar_eg": "خلع في المفصل",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0431",
+  "en": "joint",
+  "ar_eg": "مفصل",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0432",
+  "en": "cartilage",
+  "ar_eg": "غضروف",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0433",
+  "en": "ligament",
+  "ar_eg": "رباط",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0434",
+  "en": "tendon",
+  "ar_eg": "وتر",
+  "domains": [
+   "ortho",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0435",
+  "en": "arthritis",
+  "ar_eg": "التهاب مفاصل / خشونة",
+  "domains": [
+   "ortho",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0436",
+  "en": "osteoarthritis",
+  "ar_eg": "خشونة المفاصل",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0437",
+  "en": "osteoporosis",
+  "ar_eg": "هشاشة العظام",
+  "domains": [
+   "ortho",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0438",
+  "en": "bone density scan",
+  "ar_eg": "قياس كثافة العظام",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0439",
+  "en": "MRI",
+  "ar_eg": "رنين مغناطيسي",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0440",
+  "en": "x-ray",
+  "ar_eg": "أشعة عادية",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0441",
+  "en": "cortisone injection",
+  "ar_eg": "حقنة كورتيزون",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0442",
+  "en": "arthroscopy",
+  "ar_eg": "منظار مفصل",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0443",
+  "en": "carpal tunnel",
+  "ar_eg": "النفق الرسغي (تنميل في الإيد)",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0444",
+  "en": "spinal fusion",
+  "ar_eg": "تثبيت فقرات",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0445",
+  "en": "scoliosis",
+  "ar_eg": "انحناء العمود الفقري",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0446",
+  "en": "bone spur",
+  "ar_eg": "نتوء عظمي / شوكة",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0447",
+  "en": "plantar fasciitis",
+  "ar_eg": "التهاب أوتار القدم / شوكة في الكعب",
+  "domains": [
+   "ortho"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

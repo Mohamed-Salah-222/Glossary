@@ -1,0 +1,456 @@
+[
+ {
+  "id": "t0745",
+  "en": "proof of residence",
+  "ar_eg": "إثبات سكن",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0760",
+  "en": "authorized representative",
+  "ar_eg": "وكيل معتمد",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0805",
+  "en": "HIPAA",
+  "ar_eg": "قانون خصوصية بيانات المريض",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0822",
+  "en": "food stamps (SNAP)",
+  "ar_eg": "كوبونات الأكل",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0866",
+  "en": "immigration status",
+  "ar_eg": "وضع الإقامة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"alien status\" is legal jargon; Arabic is وضع الإقامة"
+ },
+ {
+  "id": "t0867",
+  "en": "work authorization",
+  "ar_eg": "تصريح عمل",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0868",
+  "en": "unemployment benefits",
+  "ar_eg": "إعانة البطالة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0870",
+  "en": "accommodations",
+  "ar_eg": "تسهيلات / ترتيبات خاصة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0874",
+  "en": "shelter",
+  "ar_eg": "دار إيواء",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0891",
+  "en": "spouse",
+  "ar_eg": "الزوج / الزوجة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"قرين\" (literary, no patient says it)"
+ },
+ {
+  "id": "t0910",
+  "en": "utility bill",
+  "ar_eg": "فاتورة كهربا / مية / غاز",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0953",
+  "en": "handicap placard",
+  "ar_eg": "كارنيه إعاقة للعربية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0972",
+  "en": "landlord",
+  "ar_eg": "صاحب البيت",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0977",
+  "en": "case manager",
+  "ar_eg": "مسؤول متابعة الحالة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1050",
+  "en": "approval notice",
+  "ar_eg": "خطاب الموافقة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1051",
+  "en": "utilities",
+  "ar_eg": "المرافق (كهربا ومية وغاز)",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1054",
+  "en": "notice of decision",
+  "ar_eg": "خطاب القرار",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1069",
+  "en": "release of information (ROI)",
+  "ar_eg": "إذن بالإفراج عن البيانات",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1083",
+  "en": "IEP meeting",
+  "ar_eg": "اجتماع الخطة التعليمية الفردية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1087",
+  "en": "newborn care / bonding leave",
+  "ar_eg": "إجازة رعاية المولود",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"bonding claim\" isn't \"مطالبة ترابط\""
+ },
+ {
+  "id": "t1100",
+  "en": "pay stubs",
+  "ar_eg": "قسايم المرتب",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: Egyptian word is قسيمة/مفردات مرتب"
+ },
+ {
+  "id": "t1166",
+  "en": "sliding fee scale",
+  "ar_eg": "رسوم حسب الدخل",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1199",
+  "en": "escalate the issue",
+  "ar_eg": "ارفع الموضوع لجهة أعلى",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1222",
+  "en": "overbook",
+  "ar_eg": "حجز أكتر من الطاقة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1234",
+  "en": "self-addressed stamped envelope",
+  "ar_eg": "ظرف عليه عنوانك وطابع",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1238",
+  "en": "community health worker",
+  "ar_eg": "عامل صحة مجتمعية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1248",
+  "en": "assigned sex at birth",
+  "ar_eg": "الجنس عند الولادة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1249",
+  "en": "TTY / relay service",
+  "ar_eg": "خدمة اتصال لضعاف السمع",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1252",
+  "en": "paid caregiver",
+  "ar_eg": "مرافق بأجر",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1269",
+  "en": "resides",
+  "ar_eg": "ساكن / مقيم",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1283",
+  "en": "recertification",
+  "ar_eg": "تجديد الاعتماد",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1286",
+  "en": "case worker",
+  "ar_eg": "أخصائي متابعة الحالة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1287",
+  "en": "demographics",
+  "ar_eg": "البيانات الشخصية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1292",
+  "en": "financial responsibility form",
+  "ar_eg": "إقرار مسؤولية مالية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1293",
+  "en": "permit",
+  "ar_eg": "تصريح",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1298",
+  "en": "third party",
+  "ar_eg": "طرف تالت",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1316",
+  "en": "intake appointment",
+  "ar_eg": "أول مقابلة تسجيل",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1320",
+  "en": "courtesy call",
+  "ar_eg": "مكالمة متابعة",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1329",
+  "en": "background check",
+  "ar_eg": "فحص السجل الجنائي",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1337",
+  "en": "evacuation",
+  "ar_eg": "إخلاء",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1368",
+  "en": "statutory disability",
+  "ar_eg": "إعاقة مؤقتة حسب القانون",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1380",
+  "en": "department of human services",
+  "ar_eg": "إدارة الخدمات الإنسانية",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1389",
+  "en": "disabled parking placard",
+  "ar_eg": "كارنيه ركنة المعاقين",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1393",
+  "en": "eviction / shut-off notice",
+  "ar_eg": "إنذار بقطع الكهربا",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1405",
+  "en": "suspended (from school)",
+  "ar_eg": "متوقفة عن المدرسة يومين",
+  "domains": [
+   "social"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

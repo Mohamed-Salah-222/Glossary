@@ -1,0 +1,123 @@
+[
+ {
+  "id": "t0204",
+  "en": "well-child visit",
+  "ar_eg": "كشف دوري للطفل",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0205",
+  "en": "immunizations / vaccines",
+  "ar_eg": "تطعيمات",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0206",
+  "en": "growth chart",
+  "ar_eg": "منحنى النمو",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0207",
+  "en": "developmental milestones",
+  "ar_eg": "مراحل النمو",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0208",
+  "en": "formula",
+  "ar_eg": "لبن صناعي",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0209",
+  "en": "teething",
+  "ar_eg": "التسنين",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0210",
+  "en": "diaper rash",
+  "ar_eg": "التهاب الحفاضة",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0211",
+  "en": "ear infection",
+  "ar_eg": "التهاب في الودن",
+  "domains": [
+   "peds",
+   "ent"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0212",
+  "en": "RSV",
+  "ar_eg": "فيروس تنفسي (RSV)",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0213",
+  "en": "developmental delay",
+  "ar_eg": "تأخر في النمو",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0214",
+  "en": "fussy",
+  "ar_eg": "نكدي / بيعيط كتير",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0215",
+  "en": "lead screening",
+  "ar_eg": "تحليل الرصاص",
+  "domains": [
+   "peds"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

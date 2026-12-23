@@ -18,8 +18,13 @@ An offline English <> Arabic glossary for phone interpreters, used live during c
 
 ## Layout
 
-- `/data` – glossary JSON (`domains.json`, `terms.json`)
+- `/data` – glossary JSON, validated by `scripts/validate-data.ts` before every build:
+  - `domains.json` – domains with their group, in display order
+  - `terms/<domainId>.json` – terms, filed under their first domain
+  - `scripts/<domainId>.json` – scripted lines grouped into chunks
+  - `clusters.json` – groups of related term ids
+  - `dialects/*.json` – dialect entries (must be verified and sourced; see `dialects/README.md`)
 - `/src/components` – React components
-- `/src/lib` – non-UI logic (schemas, search, data loading)
+- `/src/lib` – non-UI logic: `schema.ts` (Zod schemas), `validate.ts` (data rules), `data/load.ts` (typed getters)
 - `/scripts` – build-time scripts (e.g. data validation)
 - `/tests` – unit tests (Vitest) and `/tests/e2e` (Playwright)

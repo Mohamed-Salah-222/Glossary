@@ -1,0 +1,27 @@
+[
+  {
+    "id": "t1",
+    "en": "fever",
+    "ar_eg": "سخونية",
+    "domains": ["med", "nope"],
+    "source": "curated",
+    "reviewed": true,
+    "related": ["t404"]
+  },
+  {
+    "id": "t2",
+    "en": " ",
+    "ar_eg": "كحة",
+    "domains": ["med"],
+    "source": "bank",
+    "reviewed": false
+  },
+  {
+    "id": "s1",
+    "en": "dup of script line",
+    "ar_eg": "مكرر",
+    "domains": ["med"],
+    "source": "bank",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,272 @@
+[
+ {
+  "id": "t0074",
+  "en": "deductible",
+  "ar_eg": "المبلغ اللي بتدفعه الأول قبل ما التأمين يبدأ يدفع",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0075",
+  "en": "coinsurance",
+  "ar_eg": "نسبة من التكلفة بتدفعها انت",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0076",
+  "en": "out-of-pocket maximum",
+  "ar_eg": "أقصى مبلغ هتدفعه من جيبك في السنة",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0077",
+  "en": "formulary (drug list)",
+  "ar_eg": "قائمة الأدوية اللي التأمين بيغطيها",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0078",
+  "en": "Explanation of Benefits (EOB)",
+  "ar_eg": "كشف توضيح المزايا (مش فاتورة)",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0079",
+  "en": "balance billing",
+  "ar_eg": "الدكتور يحاسبك على الفرق",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0080",
+  "en": "dual eligible (Medicare + Medicaid)",
+  "ar_eg": "مستحق ميديكير وميديك إيد مع بعض",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0081",
+  "en": "coordination of benefits",
+  "ar_eg": "تنسيق التغطية بين التأمينين",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0082",
+  "en": "open enrollment",
+  "ar_eg": "فترة التسجيل المفتوح",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0083",
+  "en": "pre-existing condition",
+  "ar_eg": "مرض موجود قبل التأمين",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0084",
+  "en": "medically necessary",
+  "ar_eg": "ضروري طبيًا",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0085",
+  "en": "generic / brand name",
+  "ar_eg": "دوا بديل (جنيريك) / دوا الماركة الأصلية",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0086",
+  "en": "step therapy",
+  "ar_eg": "لازم تجرب دوا تاني الأول",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0087",
+  "en": "quantity limit",
+  "ar_eg": "حد أقصى للكمية",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0088",
+  "en": "itemized bill",
+  "ar_eg": "فاتورة مفصلة",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0089",
+  "en": "payment plan",
+  "ar_eg": "خطة تقسيط",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0090",
+  "en": "collections",
+  "ar_eg": "الدين اتحول لشركة تحصيل",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0091",
+  "en": "financial assistance / charity care",
+  "ar_eg": "مساعدة مالية من المستشفى",
+  "domains": [
+   "ins"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0777",
+  "en": "eligibility",
+  "ar_eg": "أهلية / استحقاق",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0778",
+  "en": "household size",
+  "ar_eg": "عدد أفراد الأسرة",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0837",
+  "en": "prior authorization",
+  "ar_eg": "موافقة مسبقة من التأمين",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0843",
+  "en": "insurance premium",
+  "ar_eg": "قسط التأمين",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0958",
+  "en": "policyholder",
+  "ar_eg": "صاحب البوليصة",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1045",
+  "en": "copay",
+  "ar_eg": "المبلغ اللي بتدفعه من جيبك",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1046",
+  "en": "redetermination",
+  "ar_eg": "إعادة تقييم الاستحقاق",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1108",
+  "en": "claims adjuster",
+  "ar_eg": "مقيّم التعويضات",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1369",
+  "en": "lifetime reserve days",
+  "ar_eg": "أيام احتياطية مدى الحياة (ميديكير)",
+  "domains": [
+   "ins"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

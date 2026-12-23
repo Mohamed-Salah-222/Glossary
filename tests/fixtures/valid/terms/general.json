@@ -1,0 +1,12 @@
+[
+  {
+    "id": "t3",
+    "en": "yes",
+    "ar_eg": "أيوه",
+    "ar_msa": "نعم",
+    "domains": ["general"],
+    "source": "user",
+    "reviewed": false,
+    "note": "n"
+  }
+]

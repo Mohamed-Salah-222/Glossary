@@ -1,0 +1,204 @@
+[
+ {
+  "id": "t0581",
+  "en": "pre-op appointment",
+  "ar_eg": "ميعاد ما قبل العملية",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0582",
+  "en": "nothing to eat or drink after midnight",
+  "ar_eg": "متاكلش ولا تشربش حاجة بعد نص الليل",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0583",
+  "en": "stop taking blood thinners 5 days before",
+  "ar_eg": "وقف دوا السيولة قبلها بخمس أيام",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0584",
+  "en": "consent form",
+  "ar_eg": "إقرار موافقة",
+  "domains": [
+   "surg",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0585",
+  "en": "risks and benefits",
+  "ar_eg": "المخاطر والفوايد",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0586",
+  "en": "incision",
+  "ar_eg": "فتحة / جرح العملية",
+  "domains": [
+   "surg",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0587",
+  "en": "stitches / sutures",
+  "ar_eg": "غرز",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0588",
+  "en": "staples",
+  "ar_eg": "دبابيس",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0589",
+  "en": "drain",
+  "ar_eg": "درنقة",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0590",
+  "en": "laparoscopic (keyhole) surgery",
+  "ar_eg": "عملية بالمنظار",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0591",
+  "en": "outpatient surgery",
+  "ar_eg": "عملية ومروح في نفس اليوم",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0592",
+  "en": "recovery room",
+  "ar_eg": "غرفة الإفاقة",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0593",
+  "en": "post-op instructions",
+  "ar_eg": "تعليمات بعد العملية",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0594",
+  "en": "don't lift anything heavier than 10 pounds",
+  "ar_eg": "متشيلش حاجة أتقل من ٥ كيلو تقريبًا",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0595",
+  "en": "keep the wound clean and dry",
+  "ar_eg": "خلي الجرح نضيف وناشف",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0596",
+  "en": "signs of infection: redness, swelling, pus, fever",
+  "ar_eg": "علامات الالتهاب: احمرار، ورم، صديد، سخونية",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0597",
+  "en": "remove the stitches",
+  "ar_eg": "نشيل الغرز",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0598",
+  "en": "dressing change",
+  "ar_eg": "غيار على الجرح",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0599",
+  "en": "complications",
+  "ar_eg": "مضاعفات",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0600",
+  "en": "someone must drive you home",
+  "ar_eg": "لازم حد يروحك بالعربية",
+  "domains": [
+   "surg"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

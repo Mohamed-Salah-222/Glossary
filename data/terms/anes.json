@@ -1,0 +1,163 @@
+[
+ {
+  "id": "t0601",
+  "en": "anesthesiologist",
+  "ar_eg": "دكتور التخدير",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0602",
+  "en": "general anesthesia",
+  "ar_eg": "بنج كلي",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0603",
+  "en": "local anesthesia",
+  "ar_eg": "بنج موضعي",
+  "domains": [
+   "anes",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0604",
+  "en": "sedation",
+  "ar_eg": "تخدير خفيف / مهدئ",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0605",
+  "en": "spinal anesthesia",
+  "ar_eg": "بنج نصفي",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0606",
+  "en": "epidural",
+  "ar_eg": "إبرة الظهر",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0607",
+  "en": "nerve block",
+  "ar_eg": "تخدير للعصب",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0608",
+  "en": "breathing tube",
+  "ar_eg": "أنبوبة تنفس",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0609",
+  "en": "IV line",
+  "ar_eg": "كانيولا / خط وريد",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0610",
+  "en": "any reactions to anesthesia before?",
+  "ar_eg": "حصلك أي مشكلة مع البنج قبل كده؟",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0611",
+  "en": "loose teeth, dentures or crowns?",
+  "ar_eg": "عندك سنان بتتهز أو طقم أو تلبيسات؟",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0612",
+  "en": "nausea after anesthesia",
+  "ar_eg": "غثيان بعد البنج",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0613",
+  "en": "sore throat from the tube",
+  "ar_eg": "الزور يوجعك من الأنبوبة",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0614",
+  "en": "you may feel groggy",
+  "ar_eg": "ممكن تحس إنك مدروخ / مش فايق",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0615",
+  "en": "count backwards from ten",
+  "ar_eg": "عد بالعكس من عشرة",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0616",
+  "en": "malignant hyperthermia (family history)",
+  "ar_eg": "ارتفاع حرارة خطير مع البنج (في العيلة)",
+  "domains": [
+   "anes"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

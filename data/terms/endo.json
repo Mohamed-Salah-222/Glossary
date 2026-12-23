@@ -1,0 +1,214 @@
+[
+ {
+  "id": "t0519",
+  "en": "blood sugar",
+  "ar_eg": "السكر في الدم",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0520",
+  "en": "fasting blood sugar",
+  "ar_eg": "سكر صايم",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0521",
+  "en": "low blood sugar (hypoglycemia)",
+  "ar_eg": "هبوط السكر",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0522",
+  "en": "high blood sugar",
+  "ar_eg": "السكر عالي",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0523",
+  "en": "glucometer",
+  "ar_eg": "جهاز قياس السكر",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0524",
+  "en": "test strips",
+  "ar_eg": "شرايط السكر",
+  "domains": [
+   "endo",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0525",
+  "en": "lancets",
+  "ar_eg": "سن الوخز (لانست)",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0526",
+  "en": "continuous glucose monitor",
+  "ar_eg": "جهاز قياس السكر المستمر (الحساس)",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0527",
+  "en": "insulin pen",
+  "ar_eg": "قلم إنسولين",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0528",
+  "en": "long-acting / short-acting insulin",
+  "ar_eg": "إنسولين طويل المفعول / سريع المفعول",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0529",
+  "en": "units of insulin",
+  "ar_eg": "وحدات إنسولين",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0530",
+  "en": "carbohydrates (carbs)",
+  "ar_eg": "النشويات",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0531",
+  "en": "diabetic foot exam",
+  "ar_eg": "كشف القدم للسكري",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0532",
+  "en": "diabetic neuropathy",
+  "ar_eg": "التهاب أعصاب من السكر",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0533",
+  "en": "underactive thyroid (hypothyroidism)",
+  "ar_eg": "خمول الغدة الدرقية",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0534",
+  "en": "overactive thyroid (hyperthyroidism)",
+  "ar_eg": "نشاط زايد في الغدة الدرقية",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0535",
+  "en": "thyroid nodule",
+  "ar_eg": "عقدة في الغدة",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0536",
+  "en": "goiter",
+  "ar_eg": "تضخم الغدة الدرقية",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0537",
+  "en": "hormones",
+  "ar_eg": "هرمونات",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0538",
+  "en": "PCOS",
+  "ar_eg": "تكيس المبايض",
+  "domains": [
+   "endo",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0539",
+  "en": "excessive thirst",
+  "ar_eg": "عطش كتير",
+  "domains": [
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

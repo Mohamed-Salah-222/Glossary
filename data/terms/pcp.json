@@ -1,0 +1,315 @@
+[
+ {
+  "id": "t0153",
+  "en": "annual physical",
+  "ar_eg": "كشف سنوي",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0154",
+  "en": "vital signs",
+  "ar_eg": "العلامات الحيوية",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0155",
+  "en": "blood work",
+  "ar_eg": "تحاليل دم",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0156",
+  "en": "fasting (nothing to eat after midnight)",
+  "ar_eg": "صايم (متاكلش حاجة بعد نص الليل)",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0157",
+  "en": "urine sample",
+  "ar_eg": "عينة بول",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0158",
+  "en": "prescription refill",
+  "ar_eg": "تجديد الروشتة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0159",
+  "en": "dosage",
+  "ar_eg": "الجرعة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0160",
+  "en": "twice a day",
+  "ar_eg": "مرتين في اليوم",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0161",
+  "en": "on an empty stomach",
+  "ar_eg": "على معدة فاضية",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0162",
+  "en": "side effects",
+  "ar_eg": "آثار جانبية",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0163",
+  "en": "over the counter",
+  "ar_eg": "من غير روشتة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0164",
+  "en": "allergies",
+  "ar_eg": "حساسية",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0165",
+  "en": "flu shot",
+  "ar_eg": "تطعيمة الإنفلونزا",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0166",
+  "en": "diabetes / blood sugar",
+  "ar_eg": "السكر",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0167",
+  "en": "A1C",
+  "ar_eg": "تحليل السكر التراكمي",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0168",
+  "en": "thyroid",
+  "ar_eg": "الغدة الدرقية",
+  "domains": [
+   "pcp",
+   "endo"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0169",
+  "en": "follow-up visit",
+  "ar_eg": "زيارة متابعة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0170",
+  "en": "referral to a specialist",
+  "ar_eg": "تحويل لدكتور متخصص",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0171",
+  "en": "fever",
+  "ar_eg": "سخونية",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0172",
+  "en": "sore throat",
+  "ar_eg": "التهاب في الزور",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0173",
+  "en": "stuffy nose / congestion",
+  "ar_eg": "مناخيري مسدودة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0174",
+  "en": "cough",
+  "ar_eg": "كحة",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0175",
+  "en": "nausea",
+  "ar_eg": "غثيان / نفسي غامة عليا",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0176",
+  "en": "vomiting",
+  "ar_eg": "ترجيع",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0177",
+  "en": "diarrhea",
+  "ar_eg": "إسهال",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0178",
+  "en": "constipation",
+  "ar_eg": "إمساك",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0179",
+  "en": "rash",
+  "ar_eg": "طفح جلدي",
+  "domains": [
+   "pcp",
+   "derm"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0180",
+  "en": "screening",
+  "ar_eg": "فحص دوري",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0181",
+  "en": "colonoscopy",
+  "ar_eg": "منظار قولون",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0182",
+  "en": "mammogram",
+  "ar_eg": "ماموجرام (أشعة على الثدي)",
+  "domains": [
+   "pcp"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0183",
+  "en": "Pap smear",
+  "ar_eg": "مسحة عنق الرحم",
+  "domains": [
+   "pcp",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

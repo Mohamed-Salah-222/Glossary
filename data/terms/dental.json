@@ -1,0 +1,344 @@
+[
+ {
+  "id": "t0092",
+  "en": "cleaning",
+  "ar_eg": "تنضيف سنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0093",
+  "en": "deep cleaning (scaling and root planing)",
+  "ar_eg": "تنضيف عميق للجير تحت اللثة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0094",
+  "en": "cavity / tooth decay",
+  "ar_eg": "تسوس",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0095",
+  "en": "filling",
+  "ar_eg": "حشو",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0096",
+  "en": "root canal",
+  "ar_eg": "حشو عصب",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0097",
+  "en": "crown / cap",
+  "ar_eg": "طربوش / تلبيسة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0098",
+  "en": "extraction / pull the tooth",
+  "ar_eg": "خلع",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0099",
+  "en": "wisdom tooth",
+  "ar_eg": "ضرس العقل",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0100",
+  "en": "gums",
+  "ar_eg": "اللثة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0101",
+  "en": "gingivitis",
+  "ar_eg": "التهاب اللثة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0102",
+  "en": "gum disease (periodontitis)",
+  "ar_eg": "أمراض اللثة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0103",
+  "en": "plaque",
+  "ar_eg": "طبقة البكتيريا على السنان (بلاك)",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0104",
+  "en": "tartar",
+  "ar_eg": "الجير",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0105",
+  "en": "abscess",
+  "ar_eg": "خراج",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0106",
+  "en": "dental x-rays",
+  "ar_eg": "أشعة على السنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0107",
+  "en": "bridge",
+  "ar_eg": "كوبري",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0108",
+  "en": "implant",
+  "ar_eg": "زرعة",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0109",
+  "en": "dentures / partial denture",
+  "ar_eg": "طقم سنان / طقم جزئي",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0110",
+  "en": "braces",
+  "ar_eg": "تقويم",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0111",
+  "en": "retainer",
+  "ar_eg": "مثبت بعد التقويم",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0112",
+  "en": "sealants",
+  "ar_eg": "مادة عازلة لحماية الضروس",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0113",
+  "en": "fluoride",
+  "ar_eg": "فلورايد",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0114",
+  "en": "numbing / local anesthesia",
+  "ar_eg": "بنج موضعي",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0115",
+  "en": "molar",
+  "ar_eg": "ضرس",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0116",
+  "en": "front tooth / incisor",
+  "ar_eg": "سنة قدام",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0117",
+  "en": "canine",
+  "ar_eg": "ناب",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0118",
+  "en": "bite",
+  "ar_eg": "قفلة السنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0119",
+  "en": "teeth grinding",
+  "ar_eg": "جز على السنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0120",
+  "en": "night guard",
+  "ar_eg": "واقي ليلي للسنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0121",
+  "en": "tooth sensitivity",
+  "ar_eg": "حساسية في السنان",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0122",
+  "en": "dry socket",
+  "ar_eg": "التهاب مكان الخلع",
+  "domains": [
+   "dental",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0123",
+  "en": "bite down on the gauze",
+  "ar_eg": "اقفل على الشاش",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0124",
+  "en": "oral surgeon",
+  "ar_eg": "جراح فم",
+  "domains": [
+   "dental"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0125",
+  "en": "swelling",
+  "ar_eg": "ورم / انتفاخ",
+  "domains": [
+   "dental",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

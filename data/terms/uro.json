@@ -1,0 +1,287 @@
+[
+ {
+  "id": "t0286",
+  "en": "urinary tract infection (UTI)",
+  "ar_eg": "التهاب في المسالك البولية",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0287",
+  "en": "burning when urinating",
+  "ar_eg": "حرقان في البول",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0288",
+  "en": "frequent urination",
+  "ar_eg": "تبول كتير / بتدخل الحمام كتير",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0289",
+  "en": "urgency",
+  "ar_eg": "زنقة / مش قادر تمسك نفسك",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0290",
+  "en": "incontinence / leaking urine",
+  "ar_eg": "سلس بول / البول بينزل غصب عنك",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0291",
+  "en": "waking up at night to urinate",
+  "ar_eg": "بتصحى بالليل تدخل الحمام",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0292",
+  "en": "blood in the urine",
+  "ar_eg": "دم في البول",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0293",
+  "en": "weak stream",
+  "ar_eg": "البول بينزل ضعيف",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0294",
+  "en": "trouble starting to urinate",
+  "ar_eg": "صعوبة في بداية التبول",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0295",
+  "en": "emptying your bladder completely",
+  "ar_eg": "بتفضي المثانة كلها",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0296",
+  "en": "kidney stones",
+  "ar_eg": "حصوة في الكلى",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0297",
+  "en": "flank pain",
+  "ar_eg": "ألم في الجنب من ورا",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0298",
+  "en": "bladder",
+  "ar_eg": "المثانة",
+  "domains": [
+   "uro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0299",
+  "en": "prostate",
+  "ar_eg": "البروستاتا",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0300",
+  "en": "enlarged prostate (BPH)",
+  "ar_eg": "تضخم البروستاتا",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0301",
+  "en": "PSA test",
+  "ar_eg": "تحليل البروستاتا (PSA)",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0302",
+  "en": "catheter",
+  "ar_eg": "قسطرة بول",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0303",
+  "en": "cystoscopy",
+  "ar_eg": "منظار مثانة",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0304",
+  "en": "urine culture",
+  "ar_eg": "مزرعة بول",
+  "domains": [
+   "uro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0305",
+  "en": "erectile dysfunction",
+  "ar_eg": "ضعف انتصاب",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0306",
+  "en": "testicles",
+  "ar_eg": "الخصيتين",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0307",
+  "en": "vasectomy",
+  "ar_eg": "ربط القناة المنوية",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0308",
+  "en": "dialysis",
+  "ar_eg": "غسيل كلوي",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0309",
+  "en": "kidney failure",
+  "ar_eg": "فشل كلوي",
+  "domains": [
+   "uro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0310",
+  "en": "lithotripsy (shock waves for stones)",
+  "ar_eg": "تفتيت الحصوة بالموجات",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0311",
+  "en": "ureter",
+  "ar_eg": "الحالب",
+  "domains": [
+   "uro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0312",
+  "en": "urethra",
+  "ar_eg": "مجرى البول",
+  "domains": [
+   "uro",
+   "med"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0313",
+  "en": "overactive bladder",
+  "ar_eg": "فرط نشاط المثانة",
+  "domains": [
+   "uro"
+  ],
+  "source": "curated",
+  "reviewed": false
+ }
+]

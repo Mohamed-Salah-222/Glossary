@@ -1,0 +1,594 @@
+[
+ {
+  "id": "t0231",
+  "en": "court",
+  "ar_eg": "محكمة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0232",
+  "en": "hearing",
+  "ar_eg": "جلسة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0233",
+  "en": "judge",
+  "ar_eg": "القاضي",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0234",
+  "en": "attorney / lawyer",
+  "ar_eg": "محامي",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0235",
+  "en": "public defender",
+  "ar_eg": "محامي من المحكمة ببلاش",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0236",
+  "en": "plea",
+  "ar_eg": "الرد على التهمة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0237",
+  "en": "guilty / not guilty",
+  "ar_eg": "مذنب / مش مذنب",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0238",
+  "en": "bail",
+  "ar_eg": "كفالة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0239",
+  "en": "probation",
+  "ar_eg": "مراقبة (فترة اختبار)",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0240",
+  "en": "custody",
+  "ar_eg": "حضانة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0241",
+  "en": "restraining order",
+  "ar_eg": "أمر بعدم التعرض",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0242",
+  "en": "subpoena",
+  "ar_eg": "استدعاء من المحكمة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0243",
+  "en": "testimony",
+  "ar_eg": "شهادة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0244",
+  "en": "under oath",
+  "ar_eg": "تحت القسم",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0245",
+  "en": "misdemeanor",
+  "ar_eg": "جنحة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0246",
+  "en": "felony",
+  "ar_eg": "جناية",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0247",
+  "en": "charges",
+  "ar_eg": "تهم",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0248",
+  "en": "the case was dismissed",
+  "ar_eg": "القضية اتشطبت",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0249",
+  "en": "sentence",
+  "ar_eg": "الحكم",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0250",
+  "en": "asylum",
+  "ar_eg": "لجوء",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0251",
+  "en": "deportation / removal",
+  "ar_eg": "ترحيل",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0252",
+  "en": "citation / ticket",
+  "ar_eg": "مخالفة",
+  "domains": [
+   "legal"
+  ],
+  "source": "curated",
+  "reviewed": false
+ },
+ {
+  "id": "t0759",
+  "en": "appeal",
+  "ar_eg": "استئناف / تظلّم",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0762",
+  "en": "sexual harassment",
+  "ar_eg": "تحرش جنسي",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0773",
+  "en": "guardianship",
+  "ar_eg": "وصاية / ولاية",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0808",
+  "en": "health care proxy",
+  "ar_eg": "وكيل للقرارات الطبية",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0846",
+  "en": "minors",
+  "ar_eg": "قُصّر",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0849",
+  "en": "legal guardian",
+  "ar_eg": "وصي قانوني",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0850",
+  "en": "durable power of attorney",
+  "ar_eg": "توكيل رسمي ساري حتى لو فقد الأهلية",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0851",
+  "en": "advance directive",
+  "ar_eg": "وصية طبية مسبقة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0869",
+  "en": "child support",
+  "ar_eg": "نفقة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0881",
+  "en": "domestic violence",
+  "ar_eg": "عنف أسري",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0934",
+  "en": "assistant prosecutor",
+  "ar_eg": "وكيل نيابة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0935",
+  "en": "dismiss the case",
+  "ar_eg": "يحفظ القضية / يشطبها",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0936",
+  "en": "affidavit",
+  "ar_eg": "إقرار مكتوب بحلف اليمين",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0956",
+  "en": "divorce decree",
+  "ar_eg": "حكم الطلاق",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0957",
+  "en": "fraud",
+  "ar_eg": "احتيال / نصب",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0978",
+  "en": "competency to stand trial",
+  "ar_eg": "الأهلية للمحاكمة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0979",
+  "en": "alleged offense",
+  "ar_eg": "التهمة المنسوبة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0980",
+  "en": "prosecutor",
+  "ar_eg": "النيابة / المدعي العام",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t0981",
+  "en": "testify",
+  "ar_eg": "يشهد",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1030",
+  "en": "court date",
+  "ar_eg": "ميعاد الجلسة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1047",
+  "en": "discriminate",
+  "ar_eg": "يميّز ضد",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1048",
+  "en": "under penalty of perjury",
+  "ar_eg": "وإنت مسؤول قانونيًا لو الكلام ده غلط",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1049",
+  "en": "perjury",
+  "ar_eg": "شهادة زور",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: \"الحنث باليمين\" is formal; شهادة زور is what people say"
+ },
+ {
+  "id": "t1052",
+  "en": "lawful permanent resident",
+  "ar_eg": "مقيم دائم (جرين كارد)",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1053",
+  "en": "objection",
+  "ar_eg": "اعتراض",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1076",
+  "en": "naturalization (applying for citizenship)",
+  "ar_eg": "التقديم على الجنسية",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1089",
+  "en": "refugee",
+  "ar_eg": "لاجئ",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1090",
+  "en": "unauthorized disclosure",
+  "ar_eg": "إفشاء بيانات بدون إذن",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1099",
+  "en": "green card petition",
+  "ar_eg": "طلب جرين كارد",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1107",
+  "en": "attorney",
+  "ar_eg": "محامي",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1120",
+  "en": "I authorized my sister to speak on my behalf",
+  "ar_eg": "أنا موكّلة أختي تتكلم عني",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1127",
+  "en": "assigned counsel",
+  "ar_eg": "محامي منتدب",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1139",
+  "en": "trust (legal)",
+  "ar_eg": "صندوق ائتماني",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true,
+  "note": "FIX: AI said \"الوصية\" (will), which is a different thing"
+ },
+ {
+  "id": "t1148",
+  "en": "malpractice",
+  "ar_eg": "إهمال طبي",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1184",
+  "en": "violation / ticket",
+  "ar_eg": "مخالفة",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1185",
+  "en": "default judgment",
+  "ar_eg": "حكم غيابي",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ },
+ {
+  "id": "t1408",
+  "en": "mineral rights",
+  "ar_eg": "حقوق التعدين",
+  "domains": [
+   "legal"
+  ],
+  "source": "bank",
+  "reviewed": true
+ }
+]

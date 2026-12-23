@@ -1,0 +1,5 @@
+[
+  { "id": "rr", "label": "Rights", "group": "Insurance & benefits" },
+  { "id": "med", "label": "Medical", "group": "Medical" },
+  { "id": "general", "label": "General", "group": "Other" }
+]
