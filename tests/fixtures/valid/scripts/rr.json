@@ -3,6 +3,8 @@
     "id": "rr-opening",
     "domain": "rr",
     "title": "Opening",
-    "lines": [{ "id": "s1", "en": "Hello", "ar_eg": "أهلاً" }]
+    "lines": [
+      { "id": "s1", "en": "Hello", "ar_eg": "أهلاً", "source": "curated", "reviewed": false }
+    ]
   }
 ]

@@ -99,7 +99,12 @@ describe('validateData', () => {
     const raw = base();
     raw.termFiles.med = [term({ domains: ['med', 'zzz'] })];
     raw.scriptFiles.rr = [
-      { id: 'c', domain: 'yyy', title: 'T', lines: [{ id: 'l', en: 'e', ar_eg: 'ع' }] },
+      {
+        id: 'c',
+        domain: 'yyy',
+        title: 'T',
+        lines: [{ id: 'l', en: 'e', ar_eg: 'ع', source: 'curated', reviewed: false }],
+      },
     ];
     const errors = errorsOf(raw).join('\n');
     expect(errors).toMatch(/term tx: unknown domain "zzz"/);
@@ -130,5 +135,47 @@ describe('validateData', () => {
       { id: 'd', dialect: 'lv', word: 'w', meaning_en: 'm', source: '', verified: true },
     ];
     expect(errorsOf(raw).join('\n')).toMatch(/dialects\/lv\.json at 0\.source/);
+  });
+
+  it('rejects a script line without source or reviewed', () => {
+    const raw = base();
+    raw.scriptFiles.rr = [
+      { id: 'c', domain: 'rr', title: 'T', lines: [{ id: 'l', en: 'e', ar_eg: 'ع' }] },
+    ];
+    const errors = errorsOf(raw).join('\n');
+    expect(errors).toMatch(/scripts\/rr\.json at 0\.lines\.0\.source/);
+    expect(errors).toMatch(/scripts\/rr\.json at 0\.lines\.0\.reviewed/);
+  });
+
+  it('accepts false_friend as an explanation and allows unverified entries', () => {
+    const raw = base();
+    raw.dialectFiles.lv = [
+      {
+        id: 'd',
+        dialect: 'lv',
+        word: 'w',
+        meaning_en: 'm',
+        false_friend: 'means x in Egypt',
+        source: 's',
+        verified: false,
+      },
+    ];
+    expect(validateData(raw).errors).toEqual([]);
+  });
+
+  it.each([[true], [' ']])('rejects false_friend = %j', (false_friend) => {
+    const raw = base();
+    raw.dialectFiles.lv = [
+      {
+        id: 'd',
+        dialect: 'lv',
+        word: 'w',
+        meaning_en: 'm',
+        false_friend,
+        source: 's',
+        verified: true,
+      },
+    ];
+    expect(errorsOf(raw).join('\n')).toMatch(/dialects\/lv\.json at 0\.false_friend/);
   });
 });

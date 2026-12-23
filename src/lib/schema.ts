@@ -33,6 +33,8 @@ export const ScriptLineSchema = z.strictObject({
   en: text,
   ar_eg: text,
   ar_msa: text.optional(),
+  source: z.enum(TERM_SOURCES),
+  reviewed: z.boolean(),
 });
 
 export const ScriptChunkSchema = z.strictObject({
@@ -59,8 +61,10 @@ export const DialectEntrySchema = z.strictObject({
   meaning_en: text,
   meaning_eg: text.optional(),
   meaning_msa: text.optional(),
-  false_friend: z.boolean().optional(),
+  /** Explanation of how this word misleads (e.g. it means something else in Egyptian). */
+  false_friend: text.optional(),
   source: text,
+  /** Unverified entries are allowed; the UI must show that they are unverified. */
   verified: z.boolean(),
 });
 

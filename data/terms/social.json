@@ -452,5 +452,15 @@
   ],
   "source": "bank",
   "reviewed": true
+ },
+ {
+  "id": "t1435",
+  "en": "care coordinator",
+  "ar_eg": "منسق الرعاية",
+  "domains": [
+   "social"
+  ],
+  "source": "curated",
+  "reviewed": false
  }
 ]

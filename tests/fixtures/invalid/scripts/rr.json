@@ -3,12 +3,14 @@
     "id": "rr-opening",
     "domain": "rr",
     "title": "Opening",
-    "lines": [{ "id": "s1", "en": "Hello", "ar_eg": "أهلاً" }]
+    "lines": [
+      { "id": "s1", "en": "Hello", "ar_eg": "أهلاً", "source": "curated", "reviewed": false }
+    ]
   },
   {
     "id": "rr-closing",
     "domain": "rr",
     "title": "Closing",
-    "lines": [{ "id": "s2", "en": "Bye", "ar_eg": "" }]
+    "lines": [{ "id": "s2", "en": "Bye", "ar_eg": "", "source": "curated", "reviewed": false }]
   }
 ]

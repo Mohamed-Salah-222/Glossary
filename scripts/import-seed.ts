@@ -5,7 +5,8 @@
  *   data/scripts/rr.json     sectioned "rr" terms, as ScriptChunks
  *   data/terms/<domain>.json remaining terms, split by their first domain
  *
- * It has already been run. It is kept for reference and refuses to run again once
+ * It has already been run. Its output predates later fixes (script lines now also carry
+ * source and reviewed; see "Data fixes after Phase 1"). It is kept for reference and refuses to run again once
  * data/terms.json is gone. It never changes English or Arabic text, and checks that
  * after writing.
  *

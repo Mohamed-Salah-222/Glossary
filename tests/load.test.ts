@@ -23,12 +23,12 @@ describe('data getters', () => {
     expect(groups[1]?.domains[0]?.id).toBe('pcp');
   });
 
-  it('keeps every seed item: terms + script lines = 1434', () => {
+  it('keeps every seed item plus t1435: terms + script lines = 1435', () => {
     const lines = getScripts('rr').reduce((n, c) => n + c.lines.length, 0);
-    expect(getAllTerms()).toHaveLength(1361);
+    expect(getAllTerms()).toHaveLength(1362);
     expect(lines).toBe(73);
-    expect(getAllTerms().length + lines).toBe(1434);
-    expect(new Set(getAllTerms().map((t) => t.id)).size).toBe(1361);
+    expect(getAllTerms().length + lines).toBe(1435);
+    expect(new Set(getAllTerms().map((t) => t.id)).size).toBe(1362);
   });
 
   it('returns terms for a domain, including terms filed under another domain', () => {
@@ -62,5 +62,19 @@ describe('data getters', () => {
   it('returns empty clusters and dialect entries', () => {
     expect(getClusters()).toEqual([]);
     expect(getDialectEntries()).toEqual([]);
+  });
+
+  it('has a social "care coordinator" term with the same Arabic as script line t0068', () => {
+    const line = getScripts('rr')
+      .flatMap((c) => c.lines)
+      .find((l) => l.id === 't0068');
+    const term = getTerms('social').find((t) => t.id === 't1435');
+    expect(term).toMatchObject({ en: 'care coordinator', domains: ['social'], reviewed: false });
+    expect(term?.ar_eg).toBe(line?.ar_eg);
+  });
+
+  it('gives every script line source and reviewed', () => {
+    const lines = getScripts('rr').flatMap((c) => c.lines);
+    expect(lines.every((l) => l.source === 'curated' && l.reviewed === false)).toBe(true);
   });
 });

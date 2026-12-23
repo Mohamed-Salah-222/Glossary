@@ -6,5 +6,14 @@
     "meaning_en": "m",
     "source": "fixture",
     "verified": true
+  },
+  {
+    "id": "d2",
+    "dialect": "eg",
+    "word": "w2",
+    "meaning_en": "m2",
+    "false_friend": "explanation",
+    "source": "fixture",
+    "verified": false
   }
 ]

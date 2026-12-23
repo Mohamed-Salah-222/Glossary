@@ -7,82 +7,114 @@
    {
     "id": "t0001",
     "en": "This call may be recorded for quality and training purposes",
-    "ar_eg": "المكالمة دي ممكن تتسجل عشان الجودة والتدريب"
+    "ar_eg": "المكالمة دي ممكن تتسجل عشان الجودة والتدريب",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0002",
     "en": "Can you please verify your full name and date of birth?",
-    "ar_eg": "ممكن تأكدلي اسمك بالكامل وتاريخ ميلادك؟"
+    "ar_eg": "ممكن تأكدلي اسمك بالكامل وتاريخ ميلادك؟",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0003",
     "en": "Can you confirm the address we have on file?",
-    "ar_eg": "ممكن تأكدلي العنوان المسجل عندنا؟"
+    "ar_eg": "ممكن تأكدلي العنوان المسجل عندنا؟",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0004",
     "en": "member ID number",
-    "ar_eg": "رقم العضوية"
+    "ar_eg": "رقم العضوية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0005",
     "en": "member ID card",
-    "ar_eg": "كارت العضوية / كارت التأمين"
+    "ar_eg": "كارت العضوية / كارت التأمين",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0006",
     "en": "health plan",
-    "ar_eg": "خطة التأمين الصحي"
+    "ar_eg": "خطة التأمين الصحي",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0007",
     "en": "member services",
-    "ar_eg": "خدمة الأعضاء"
+    "ar_eg": "خدمة الأعضاء",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0008",
     "en": "welcome call",
-    "ar_eg": "مكالمة ترحيب للأعضاء الجداد"
+    "ar_eg": "مكالمة ترحيب للأعضاء الجداد",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0009",
     "en": "I'm calling to welcome you to the plan",
-    "ar_eg": "بكلمك عشان أرحب بيك في الخطة"
+    "ar_eg": "بكلمك عشان أرحب بيك في الخطة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0010",
     "en": "member handbook",
-    "ar_eg": "دليل العضو"
+    "ar_eg": "دليل العضو",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0011",
     "en": "Evidence of Coverage (EOC)",
-    "ar_eg": "مستند تفاصيل التغطية"
+    "ar_eg": "مستند تفاصيل التغطية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0012",
     "en": "Summary of Benefits",
-    "ar_eg": "ملخص المزايا"
+    "ar_eg": "ملخص المزايا",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0013",
     "en": "provider directory",
-    "ar_eg": "دليل الدكاترة ومقدمي الخدمة"
+    "ar_eg": "دليل الدكاترة ومقدمي الخدمة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0014",
     "en": "in-network / out-of-network",
-    "ar_eg": "جوه الشبكة / بره شبكة التأمين"
+    "ar_eg": "جوه الشبكة / بره شبكة التأمين",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0015",
     "en": "primary care provider (PCP)",
-    "ar_eg": "الدكتور الأساسي بتاعك (دكتور الرعاية الأولية)"
+    "ar_eg": "الدكتور الأساسي بتاعك (دكتور الرعاية الأولية)",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0016",
     "en": "Notice of Privacy Practices",
-    "ar_eg": "إشعار ممارسات الخصوصية"
+    "ar_eg": "إشعار ممارسات الخصوصية",
+    "source": "curated",
+    "reviewed": false
    }
   ]
  },
@@ -94,112 +126,156 @@
    {
     "id": "t0017",
     "en": "member rights and responsibilities",
-    "ar_eg": "حقوق العضو ومسؤولياته"
+    "ar_eg": "حقوق العضو ومسؤولياته",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0018",
     "en": "I'd like to review your rights and responsibilities as a member",
-    "ar_eg": "عايز أراجع معاك حقوقك ومسؤولياتك كعضو"
+    "ar_eg": "عايز أراجع معاك حقوقك ومسؤولياتك كعضو",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0019",
     "en": "You have the right to be treated with respect and dignity",
-    "ar_eg": "من حقك تتعامل باحترام وكرامة"
+    "ar_eg": "من حقك تتعامل باحترام وكرامة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0020",
     "en": "...and with consideration for your privacy",
-    "ar_eg": "...وإن خصوصيتك تتحترم"
+    "ar_eg": "...وإن خصوصيتك تتحترم",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0021",
     "en": "right to privacy and confidentiality of your medical records",
-    "ar_eg": "من حقك ملفك الطبي يفضل سري ومحفوظ"
+    "ar_eg": "من حقك ملفك الطبي يفضل سري ومحفوظ",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0022",
     "en": "receive information about the plan, its services, practitioners and providers",
-    "ar_eg": "من حقك تعرف معلومات عن الخطة وخدماتها والدكاترة ومقدمي الخدمة"
+    "ar_eg": "من حقك تعرف معلومات عن الخطة وخدماتها والدكاترة ومقدمي الخدمة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0023",
     "en": "participate with your practitioners in making decisions about your health care",
-    "ar_eg": "من حقك تشارك مع دكاترتك في القرارات الخاصة بصحتك وعلاجك"
+    "ar_eg": "من حقك تشارك مع دكاترتك في القرارات الخاصة بصحتك وعلاجك",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0024",
     "en": "candid discussion of appropriate or medically necessary treatment options, regardless of cost or benefit coverage",
-    "ar_eg": "من حقك تتناقش بصراحة في كل خيارات العلاج المناسبة أو الضرورية طبيًا، بغض النظر عن التكلفة أو التغطية"
+    "ar_eg": "من حقك تتناقش بصراحة في كل خيارات العلاج المناسبة أو الضرورية طبيًا، بغض النظر عن التكلفة أو التغطية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0025",
     "en": "refuse treatment",
-    "ar_eg": "من حقك ترفض العلاج"
+    "ar_eg": "من حقك ترفض العلاج",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0026",
     "en": "voice complaints or appeals about the plan or the care it provides",
-    "ar_eg": "من حقك تقدم شكوى أو تظلم على الخطة أو على الرعاية اللي بتقدمها"
+    "ar_eg": "من حقك تقدم شكوى أو تظلم على الخطة أو على الرعاية اللي بتقدمها",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0027",
     "en": "make recommendations about our member rights and responsibilities policy",
-    "ar_eg": "من حقك تقدم اقتراحات على سياسة حقوق ومسؤوليات الأعضاء"
+    "ar_eg": "من حقك تقدم اقتراحات على سياسة حقوق ومسؤوليات الأعضاء",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0028",
     "en": "get interpreter services free of charge",
-    "ar_eg": "تاخد خدمة ترجمة مجانًا"
+    "ar_eg": "تاخد خدمة ترجمة مجانًا",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0029",
     "en": "get materials in other formats (large print, braille, audio)",
-    "ar_eg": "تاخد المطبوعات بأشكال تانية (خط كبير، برايل، تسجيل صوتي)"
+    "ar_eg": "تاخد المطبوعات بأشكال تانية (خط كبير، برايل، تسجيل صوتي)",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0030",
     "en": "get a second opinion",
-    "ar_eg": "تاخد رأي دكتور تاني"
+    "ar_eg": "تاخد رأي دكتور تاني",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0031",
     "en": "choose or change your PCP",
-    "ar_eg": "تختار أو تغير دكتورك الأساسي"
+    "ar_eg": "تختار أو تغير دكتورك الأساسي",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0032",
     "en": "be free from restraint or seclusion used as a means of coercion, discipline, convenience or retaliation",
-    "ar_eg": "محدش يقيدك أو يعزلك كوسيلة إجبار أو عقاب أو لراحة حد أو انتقامًا منك"
+    "ar_eg": "محدش يقيدك أو يعزلك كوسيلة إجبار أو عقاب أو لراحة حد أو انتقامًا منك",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0033",
     "en": "request a copy of your medical records and ask that they be amended or corrected",
-    "ar_eg": "تطلب نسخة من ملفك الطبي وتطلب تعديله أو تصحيحه"
+    "ar_eg": "تطلب نسخة من ملفك الطبي وتطلب تعديله أو تصحيحه",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0034",
     "en": "make an advance directive",
-    "ar_eg": "تعمل توجيهات طبية مسبقة (وصية طبية)"
+    "ar_eg": "تعمل توجيهات طبية مسبقة (وصية طبية)",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0035",
     "en": "not be discriminated against based on race, ethnicity, national origin, religion, sex, age or disability",
-    "ar_eg": "محدش يميز ضدك بسبب العرق أو الأصل أو البلد أو الدين أو الجنس أو السن أو الإعاقة"
+    "ar_eg": "محدش يميز ضدك بسبب العرق أو الأصل أو البلد أو الدين أو الجنس أو السن أو الإعاقة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0036",
     "en": "exercise your rights without it affecting the way you are treated",
-    "ar_eg": "تستخدم حقوقك من غير ما ده يأثر على طريقة معاملتك"
+    "ar_eg": "تستخدم حقوقك من غير ما ده يأثر على طريقة معاملتك",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0037",
     "en": "get emergency care without prior authorization",
-    "ar_eg": "تاخد خدمة الطوارئ من غير موافقة مسبقة"
+    "ar_eg": "تاخد خدمة الطوارئ من غير موافقة مسبقة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0038",
     "en": "get timely access to care",
-    "ar_eg": "تاخد الرعاية في وقت مناسب"
+    "ar_eg": "تاخد الرعاية في وقت مناسب",
+    "source": "curated",
+    "reviewed": false
    }
   ]
  },
@@ -211,57 +287,79 @@
    {
     "id": "t0039",
     "en": "supply information (to the extent possible) that the plan and its practitioners need to provide care",
-    "ar_eg": "تدي المعلومات اللي الخطة والدكاترة محتاجينها عشان يعالجوك، على قد ما تقدر"
+    "ar_eg": "تدي المعلومات اللي الخطة والدكاترة محتاجينها عشان يعالجوك، على قد ما تقدر",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0040",
     "en": "follow plans and instructions for care that you have agreed to with your practitioners",
-    "ar_eg": "تمشي على خطة العلاج والتعليمات اللي اتفقت عليها مع دكاترتك"
+    "ar_eg": "تمشي على خطة العلاج والتعليمات اللي اتفقت عليها مع دكاترتك",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0041",
     "en": "understand your health problems and help set mutually agreed-upon treatment goals",
-    "ar_eg": "تفهم مشاكلك الصحية وتشارك في وضع أهداف علاج متفق عليها"
+    "ar_eg": "تفهم مشاكلك الصحية وتشارك في وضع أهداف علاج متفق عليها",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0042",
     "en": "carry your member ID card with you at all times",
-    "ar_eg": "تشيل كارت العضوية معاك على طول"
+    "ar_eg": "تشيل كارت العضوية معاك على طول",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0043",
     "en": "keep your appointments, or call ahead to cancel or reschedule",
-    "ar_eg": "تروح مواعيدك، أو تتصل بدري تلغي أو تغير الميعاد"
+    "ar_eg": "تروح مواعيدك، أو تتصل بدري تلغي أو تغير الميعاد",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0044",
     "en": "let us know if your address, phone number or household changes",
-    "ar_eg": "تبلغنا لو عنوانك أو تليفونك أو عدد أفراد الأسرة اتغير"
+    "ar_eg": "تبلغنا لو عنوانك أو تليفونك أو عدد أفراد الأسرة اتغير",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0045",
     "en": "use the emergency room only for true emergencies",
-    "ar_eg": "تستخدم الطوارئ للحالات الطارئة بس"
+    "ar_eg": "تستخدم الطوارئ للحالات الطارئة بس",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0046",
     "en": "pay your copays or share of cost",
-    "ar_eg": "تدفع حصتك من التكلفة"
+    "ar_eg": "تدفع حصتك من التكلفة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0047",
     "en": "let us know if you have other insurance",
-    "ar_eg": "تبلغنا لو عندك تأمين تاني"
+    "ar_eg": "تبلغنا لو عندك تأمين تاني",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0048",
     "en": "report fraud, waste and abuse",
-    "ar_eg": "تبلغ عن الاحتيال والإهدار وسوء الاستخدام"
+    "ar_eg": "تبلغ عن الاحتيال والإهدار وسوء الاستخدام",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0049",
     "en": "treat providers and staff with respect",
-    "ar_eg": "تتعامل مع الدكاترة والموظفين باحترام"
+    "ar_eg": "تتعامل مع الدكاترة والموظفين باحترام",
+    "source": "curated",
+    "reviewed": false
    }
   ]
  },
@@ -273,62 +371,86 @@
    {
     "id": "t0050",
     "en": "grievance",
-    "ar_eg": "شكوى رسمية"
+    "ar_eg": "شكوى رسمية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0051",
     "en": "appeal",
-    "ar_eg": "تظلم (طلب إعادة نظر في القرار)"
+    "ar_eg": "تظلم (طلب إعادة نظر في القرار)",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0052",
     "en": "expedited (fast) appeal",
-    "ar_eg": "تظلم مستعجل"
+    "ar_eg": "تظلم مستعجل",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0053",
     "en": "state fair hearing",
-    "ar_eg": "جلسة استماع مع الولاية"
+    "ar_eg": "جلسة استماع مع الولاية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0054",
     "en": "independent external review",
-    "ar_eg": "مراجعة من جهة مستقلة"
+    "ar_eg": "مراجعة من جهة مستقلة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0055",
     "en": "denial",
-    "ar_eg": "رفض"
+    "ar_eg": "رفض",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0056",
     "en": "adverse benefit determination",
-    "ar_eg": "قرار ضد صالحك بخصوص التغطية"
+    "ar_eg": "قرار ضد صالحك بخصوص التغطية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0057",
     "en": "notice of action / notice of denial",
-    "ar_eg": "خطاب القرار / خطاب الرفض"
+    "ar_eg": "خطاب القرار / خطاب الرفض",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0058",
     "en": "within 60 days of the date on the letter",
-    "ar_eg": "خلال ٦٠ يوم من تاريخ الخطاب"
+    "ar_eg": "خلال ٦٠ يوم من تاريخ الخطاب",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0059",
     "en": "continuation of benefits during the appeal",
-    "ar_eg": "الخدمة تستمر لحد ما التظلم يخلص"
+    "ar_eg": "الخدمة تستمر لحد ما التظلم يخلص",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0060",
     "en": "ombudsman",
-    "ar_eg": "مكتب حماية حقوق الأعضاء (أمبودزمان)"
+    "ar_eg": "مكتب حماية حقوق الأعضاء (أمبودزمان)",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0061",
     "en": "authorized representative",
-    "ar_eg": "وكيل معتمد / حد ينوب عنك"
+    "ar_eg": "وكيل معتمد / حد ينوب عنك",
+    "source": "curated",
+    "reviewed": false
    }
   ]
  },
@@ -340,62 +462,86 @@
    {
     "id": "t0062",
     "en": "covered services",
-    "ar_eg": "الخدمات اللي التأمين بيغطيها"
+    "ar_eg": "الخدمات اللي التأمين بيغطيها",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0063",
     "en": "free rides to medical appointments",
-    "ar_eg": "مواصلات مجانية للمواعيد الطبية"
+    "ar_eg": "مواصلات مجانية للمواعيد الطبية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0064",
     "en": "over-the-counter (OTC) allowance",
-    "ar_eg": "رصيد لشراء حاجات من الصيدلية من غير روشتة"
+    "ar_eg": "رصيد لشراء حاجات من الصيدلية من غير روشتة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0065",
     "en": "24/7 nurse advice line",
-    "ar_eg": "خط تمريض ٢٤ ساعة"
+    "ar_eg": "خط تمريض ٢٤ ساعة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0066",
     "en": "Health Risk Assessment (HRA)",
-    "ar_eg": "استبيان تقييم حالتك الصحية"
+    "ar_eg": "استبيان تقييم حالتك الصحية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0067",
     "en": "care management / case management",
-    "ar_eg": "متابعة ورعاية الحالة"
+    "ar_eg": "متابعة ورعاية الحالة",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0068",
     "en": "care coordinator",
-    "ar_eg": "منسق الرعاية"
+    "ar_eg": "منسق الرعاية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0069",
     "en": "renewal / redetermination",
-    "ar_eg": "تجديد / إعادة تقييم الاستحقاق"
+    "ar_eg": "تجديد / إعادة تقييم الاستحقاق",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0070",
     "en": "effective date",
-    "ar_eg": "تاريخ بدء التغطية"
+    "ar_eg": "تاريخ بدء التغطية",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0071",
     "en": "Is there anything else I can help you with today?",
-    "ar_eg": "في حاجة تانية أقدر أساعدك فيها النهارده؟"
+    "ar_eg": "في حاجة تانية أقدر أساعدك فيها النهارده؟",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0072",
     "en": "You may receive a short survey about this call",
-    "ar_eg": "ممكن يجيلك استبيان قصير عن المكالمة دي"
+    "ar_eg": "ممكن يجيلك استبيان قصير عن المكالمة دي",
+    "source": "curated",
+    "reviewed": false
    },
    {
     "id": "t0073",
     "en": "Thank you for being a member",
-    "ar_eg": "شكرًا إنك عضو معانا"
+    "ar_eg": "شكرًا إنك عضو معانا",
+    "source": "curated",
+    "reviewed": false
    }
   ]
  }
